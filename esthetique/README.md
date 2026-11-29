@@ -35,12 +35,12 @@ Les principales caractéristiques visuelles sont :
 
 | Couleur | Utilisation |
 | :--- | :--- |
-| 🟢 Vert | Environnement de jungle |
-| 🟠 Orange | Environnement désertique |
-| 🔵 Bleu | Équipe bleue et éléments d'interface |
-| 🔴 Rouge | Équipe rouge et éléments d'alerte |
-| 🟡 Jaune | Accélération et pouvoirs |
-| 🟣 Violet | Effets spéciaux et pouvoirs |
+|  Vert | Environnement de jungle |
+|  Orange | Environnement désertique |
+|  Bleu | Équipe bleue et éléments d'interface |
+|  Rouge | Équipe rouge et éléments d'alerte |
+|  Jaune | Accélération et pouvoirs |
+|  Violet | Effets spéciaux et pouvoirs |
 
 ---
 
@@ -182,7 +182,7 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 
 ### Sources sonores
 
-Voici quelques plateformes permettant de trouver des ressources audio :
+Quelques plateformes permettant de trouver des ressources audio :
 
 - [Freesound](https://freesound.org/) — effets sonores et ambiances.
 - [Pixabay Sound Effects](https://pixabay.com/sound-effects/) — effets sonores.
@@ -194,3 +194,7 @@ Voici quelques plateformes permettant de trouver des ressources audio :
 ## Conclusion
 
 La direction artistique de Gyroforce vise à créer une expérience visuelle et sonore cohérente avec le caractère compétitif et humoristique du projet. L'utilisation d'environnements colorés, d'une interface facilement compréhensible, d'effets visuels dynamiques et d'une ambiance sonore adaptée permettra de renforcer l'immersion des joueurs et de rendre l'expérience plus divertissante.
+
+### Crédit et outils utilisés
+
+ChatGPT a été utilisé comme outil d'assistance pour la correction orthographique, grammaticale et syntaxique des textes de cette documentation.
