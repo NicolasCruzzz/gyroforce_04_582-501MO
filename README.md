@@ -31,4 +31,4 @@ Dans la version actuelle, le jeu est pensé pour huit joueurs, répartis en deux
 
 ## Pourquoi ce projet est original ?
 
-Comparativement à son inspiration, Club Penguin, Gyroforce ne propose qu’une seule expérience. Dans Club Penguin, il existe plusieurs autres expériences en plus des courses. De plus, Gyroforce proposera deux cartes différentes de celles de Club Penguin : une carte sur le thème de la jungle avec des bouées et une autre sur le thème du désert. Finalement, cette expérience constitue un renouvellement graphique par rapport à Club Penguin, qui est sorti en 2010.
+Ce jeu est original parce qu’il intègre deux cartes : la jungle et le désert. De plus, il propose une expérience de jeu sur téléphone avec une interface tactile plutôt qu’une manette traditionnelle. Il s’agit d’une course simultanée en 4 contre 4, où les joueurs doivent s’asseoir avec leurs coéquipiers en personne.
