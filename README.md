@@ -31,4 +31,4 @@ Dans la version actuelle, le jeu est pensé pour huit joueurs, répartis en deux
 
 ## Pourquoi ce projet est original ?
 
-Ce jeu est original parce qu’il intègre deux cartes : la jungle et le désert. De plus, il propose une expérience de jeu sur téléphone avec une interface tactile plutôt qu’une manette traditionnelle. Il s’agit d’une course simultanée en 4 contre 4, où les joueurs doivent s’asseoir avec leurs coéquipiers en personne.
+Ce jeu est original parce qu’il intègre deux cartes : la jungle et l'arctique. De plus, il propose une expérience de jeu sur téléphone avec une interface tactile plutôt qu’une manette traditionnelle. Il s’agit d’une course simultanée en 4 contre 4, où les joueurs doivent s’asseoir avec leurs coéquipiers en personne.
