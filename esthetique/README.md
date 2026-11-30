@@ -171,6 +171,19 @@ Quelques plateformes permettant de trouver des ressources audio :
 - Pixabay Sound Effects — effets sonores.
 - Mixkit — effets sonores gratuits.
 - Pixabay Music — musiques d'ambiance.
+### Vent
+[vent_jeux_video_course.wav](https://github.com/user-attachments/files/35623909/vent_jeux_video_course.wav)
+### Accélération
+[power_up_jeux_video_propulsion_acceleration.wav](https://github.com/user-attachments/files/35623908/power_up_jeux_video_propulsion_acceleration.wav)
+### Traineaux neige
+[traineaux_glissant_sur_la_neige.wav](https://github.com/user-attachments/files/35623907/traineaux_glissant_sur_la_neige.wav)
+### Traineaux gazon
+[traineaux_glissant_sur_le_gazon.wav](https://github.com/user-attachments/files/35623905/traineaux_glissant_sur_le_gazon.wav)
+### Collision
+[collision_jeux_video.wav](https://github.com/user-attachments/files/35623904/collision_jeux_video.wav)
+### Power up
+[power_up_jeux_video_bulle.wav](https://github.com/user-attachments/files/35623903/power_up_jeux_video_bulle.wav)
+
 
 ### Conclusion
 
