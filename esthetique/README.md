@@ -172,7 +172,7 @@ Quelques plateformes permettant de trouver des ressources audio :
 - Mixkit — effets sonores gratuits.
 - Pixabay Music — musiques d'ambiance.
 ### Vent
-[vent_jeux_video_course.wav](https://github.com/user-attachments/files/35623909/vent_jeux_video_course.wav)
+[vent_jeux_video_course.wav](esthetique/medias/vent_jeux_video_course.wav)
 ### Accélération
 [power_up_jeux_video_propulsion_acceleration.wav](https://github.com/user-attachments/files/35623908/power_up_jeux_video_propulsion_acceleration.wav)
 ### Traineaux neige
