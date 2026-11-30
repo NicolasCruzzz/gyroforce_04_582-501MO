@@ -11,13 +11,13 @@ Ce site présente la faisabilité d'un _concept d'expérience multimédia_ prés
 
 ## Résumé du projet
 
-Cette installation interactive est une course de 8 joueurs (4 v 4). Le monde aura une esthétique humoristique et chaotique. Les joueurs utiliseront la puissance du traîneau pour surpasser l’ambiance chaotique et cartoonesque. À l’aide de l'inclinaison de la manette Wii, chaque communauté peut coopérer et communiquer. Pendant la course les joueurs peuvent récupérer des pouvoirs pour modifier le parcours. L’expérience combine compétition, mouvement et interactions dans un univers conçu avec Unity.
+Cette installation interactive est une course de 8 joueurs (4 v 4). Le monde aura une esthétique humoristique et chaotique. Les joueurs utiliseront la puissance du traîneau pour surpasser l’ambiance chaotique et cartoonesque. À l’aide de l'inclinaison d'un téléphone intelligent, chaque communauté peut coopérer et communiquer. Pendant la course les joueurs peuvent récupérer des pouvoirs pour modifier le parcours. L’expérience combine compétition, mouvement et interactions dans un univers conçu avec Unity.
 
 ## Le parcours de l'interacteurs
 
 En entrant dans le studio, un total de huit personnes se répartissent en deux équipes adverses. Dans l’équipe qu’il rejoint, chaque joueur doit s’asseoir sur l’une des quatre chaises numérotées de 1 à 4. Une fois assis, le joueur doit sélectionner dans le jeu le numéro correspondant à celui de sa chaise.
 
-Lorsque les joueurs des deux équipes sont prêts, ils peuvent lancer la course. Dès que celle-ci commence, les joueurs utilisent l’inclinaison de leur manette pour se déplacer vers la gauche ou vers la droite. La manette Wii doit être tenue à l’horizontale et inclinée dans la direction souhaitée.
+Lorsque les joueurs des deux équipes sont prêts, ils peuvent lancer la course. Dès que celle-ci commence, les joueurs utilisent l’inclinaison de leur téléphone intelligent pour se déplacer vers la gauche ou vers la droite. Le téléphone intelligent doit être tenue à l’horizontale et inclinée dans la direction souhaitée.
 
 Pendant la course, les quatre membres de chaque équipe doivent communiquer entre eux afin de décider des déplacements à effectuer. Le traîneau avance à une vitesse lente et constante. Pour avancer plus rapidement que l’équipe adverse, les joueurs peuvent appuyer sur la touche d’accélération (A). Plus il y a de joueurs, parmi les quatre membres de l’équipe, qui maintiennent cette touche enfoncée, plus le traîneau accélère.
 
@@ -27,7 +27,7 @@ Le but est de communiquer efficacement afin de prendre les bonnes décisions, de
 
 ## Comment le projet s'adapte pour un à plusieurs interacteurs
 
-Dans la version actuelle, le jeu est pensé pour huit joueurs, répartis en deux équipes de quatre. Chaque joueur a sa propre manette et tout le monde suit la même course sur le grand écran. Pour que le jeu fonctionne avec moins de personnes, on pourrait garder deux équipes de même taille et faire des courses à deux contre deux ou à un contre un. Si une seule personne se présente, elle pourrait essayer le parcours en mode entraînement pour se familiariser avec les commandes et les pouvoirs.
+Dans la version actuelle, le jeu est pensé pour huit joueurs, répartis en deux équipes de quatre. Chaque joueur a son téléphone intelligent et tout le monde suit la même course sur le grand écran. Pour que le jeu fonctionne avec moins de personnes, on pourrait garder deux équipes de même taille et faire des courses à deux contre deux ou à un contre un. Si une seule personne se présente, elle pourrait essayer le parcours en mode entraînement pour se familiariser avec les commandes et les pouvoirs.
 
 ## Pourquoi ce projet est original ?
 
