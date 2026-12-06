@@ -1,4 +1,3 @@
-
 # Esthétique
 
 ## 🎨 Esthétique — Gyroforce
@@ -7,13 +6,17 @@ Cette section présente la direction artistique, l'interface utilisateur, les co
 
 ### 1. Direction artistique
 
-Gyroforce adopte une direction artistique cartoon 3D stylisée, inspirée des jeux de course arcade. L'objectif est de créer un univers coloré, humoristique et chaotique dans lequel les joueurs peuvent facilement reconnaître les différents éléments du jeu.
+Gyroforce adopte une direction artistique **3D cartoon stylisée, inspirée des jeux de course arcade**. L'objectif est de créer un univers coloré, humoristique et dynamique dans lequel les joueurs peuvent facilement reconnaître les différents éléments du jeu.
 
-Les principales caractéristiques visuelles sont :
+Les environnements et les objets utilisent un style low-poly avec des formes légèrement exagérées, des textures stylisées et des couleurs contrastées. L'ensemble doit conserver une apparence cohérente entre les différentes cartes et les éléments du jeu.
+
+**Les principales caractéristiques visuelles sont :**
 
 - Des couleurs vives et contrastées.
-- Des formes arrondies et exagérées.
-- Des environnements colorés et détaillés.
+- Des formes arrondies et légèrement exagérées.
+- Des modèles 3D stylisés de type low-poly.
+- Des textures peintes et des matériaux simples.
+- Des environnements naturels riches en détails.
 - Des obstacles originaux et humoristiques.
 - Des animations dynamiques.
 - Des effets visuels lors de l'utilisation des pouvoirs.
@@ -22,8 +25,10 @@ Les principales caractéristiques visuelles sont :
 
 | Couleur | Utilisation |
 |---|---|
-| Vert | Environnement de jungle |
+| Vert | Environnement de forêt montagneuse |
+| Brun | Chemins de terre et éléments naturels |
 | Blanc et bleu pâle | Environnement enneigé |
+| Turquoise | Glace et éléments lumineux |
 | Bleu | Équipe bleue et éléments d'interface |
 | Rouge | Équipe rouge et éléments d'alerte |
 | Jaune | Accélération et pouvoirs |
@@ -48,7 +53,7 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 **Écrans principaux**
 
 - Écran d'accueil : présentation du logo Gyroforce et accès au jeu.
-- Écran de sélection : choix de l'équipe et du numéro de chaise.
+- Écran de sélection : choix de l'équipe et de la place dans le traîneau.
 - Écran d'attente : indication des joueurs prêts à commencer.
 - Écran de course : affichage des informations essentielles pendant la partie.
 - Écran de résultats : présentation de l'équipe gagnante et du résultat de la course.
@@ -59,40 +64,48 @@ Le concept art permet de définir l'apparence des différents éléments visuels
 
 **Carte 1 — Forêt montagneuse**
 
-Ambiance : une forêt montagneuse entourée de grands sapins, de montagnes imposantes et de collines verdoyantes. Un chemin de terre traverse l'environnement et comporte des traces de pneus, des flaques d'eau et des objets mystérieux à découvrir.
+Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant vers l'avant-plan. Le chemin présente des traces de pneus, des flaques de boue et différents éléments à découvrir pendant la course.
 
 **Éléments visuels :**
 
 - Grands sapins et arbres morts dispersés dans la forêt.
 - Montagnes rocheuses et collines verdoyantes en arrière-plan.
-- Chemin de terre avec des traces de pneus et des flaques de boue.
+- Parcours descendant en terre avec des traces de pneus et des flaques de boue.
 - Rochers, fleurs et petites plantes qui bordent le parcours.
 - Bulles de pouvoir lumineuses avec des points d'interrogation.
+- Végétation dense et éléments naturels stylisés.
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
-<img width="1920" height="1080" alt="esthetique" src="https://github.com/user-attachments/assets/425704c5-6fe4-4789-9416-95ed60e6c686" />
+
+<img width="1920" alt="Concept art de la forêt montagneuse" src="https://github.com/user-attachments/assets/425704c5-6fe4-4789-9416-95ed60e6c686" />
 
 **Carte 2 — Montagne enneigée**
 
-Ambiance : un environnement hivernal coloré avec de grandes montagnes enneigées, des sapins, des glaciers et des obstacles surprenants.
+Ambiance : un environnement hivernal coloré composé de grandes montagnes enneigées, de sapins et de formations glacées. Le parcours descend à travers les montagnes et propose différentes zones de glissade ainsi que des obstacles surprenants.
 
-Éléments visuels :
+**Éléments visuels :**
 
-- Grandes montagnes recouvertes de neige.
+- Grandes montagnes rocheuses recouvertes de neige.
 - Sapins enneigés.
 - Pentes glacées et zones de glissade.
 - Igloos et petits chalets.
 - Bonhommes de neige.
 - Blocs de glace et obstacles.
-- Tempêtes de neige.
+- Effets de vent et de tempête de neige.
 
-Couleurs dominantes : blanc, bleu pâle et turquoise.
-<img width="1672" height="941" alt="hiver" src="https://github.com/user-attachments/assets/8139e0ef-e0c1-4e5b-baeb-d1620db7d4e2" />
+**Couleurs dominantes :** blanc, bleu pâle et turquoise.
+
+<img width="1672" alt="Concept art de la montagne enneigée" src="https://github.com/user-attachments/assets/8139e0ef-e0c1-4e5b-baeb-d1620db7d4e2" />
 
 **Le traîneau**
 
-Le traîneau possède un design cartoon simple et reconnaissable. Son apparence doit correspondre à l'univers humoristique du jeu tout en restant cohérente avec les deux environnements.
-<img width="1672" height="941" alt="Traîneau quatre places stylisé" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
+Le traîneau possède un design cartoon simple et reconnaissable. Il est conçu pour accueillir quatre joueurs et possède une structure principalement composée de bois et de pièces métalliques. Des patins permettent son déplacement sur les différentes surfaces.
+
+Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et de petits indicateurs lumineux, ajoutent une touche originale au design sans surcharger son apparence.
+
+Son style doit rester cohérent avec l'univers humoristique et coloré de Gyroforce ainsi qu'avec les deux environnements.
+
+<img width="1672" alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
 
 **Les pouvoirs**
 
@@ -103,6 +116,8 @@ Chaque pouvoir possède une identité visuelle distincte afin que les joueurs pu
 | Accélération | Éclair jaune |
 | Protection | Bulle bleue |
 | Tornade | Tourbillon orange |
+
+Les pouvoirs utilisent des couleurs vives, des formes simples et des effets lumineux afin d'être facilement reconnaissables pendant la course.
 
 ### 4. Démonstration d'intégration
 
@@ -126,7 +141,7 @@ Lorsqu'un joueur récupère un pouvoir :
 - Un effet visuel accompagne l'activation du pouvoir.
 - Un son spécifique est joué.
 
-La démonstration pourra présenter une portion de la jungle, le traîneau, quelques obstacles, l'interface de course et un pouvoir fonctionnel.
+La démonstration pourra présenter une portion de la forêt montagneuse, le traîneau, quelques obstacles, l'interface de course et un pouvoir fonctionnel.
 
 ### 5. Soundboard — Ambiances et effets sonores
 
@@ -136,10 +151,10 @@ L'environnement sonore contribue à renforcer l'impression de vitesse, de compé
 
 | Son | Utilisation |
 |---|---|
-| Musique de jungle | Pendant la course sur la carte jungle |
+| Musique de jungle | Pendant la course sur la carte forestière |
 | Musique hivernale | Pendant la course sur la carte enneigée |
 | Vent | Ambiance générale du parcours |
-| Eau et cascades | Ambiance de la jungle |
+| Eau et cascades | Ambiance de la forêt |
 | Vent glacial | Ambiance de la carte enneigée |
 | Craquements de glace | Ambiance des zones glacées |
 
@@ -175,23 +190,30 @@ Quelques plateformes permettant de trouver des ressources audio :
 - Pixabay Sound Effects — effets sonores.
 - Mixkit — effets sonores gratuits.
 - Pixabay Music — musiques d'ambiance.
-### Vent
-[vent_jeux_video_course.wav]([esthetique/medias/vent_jeux_video_course.wav](https://github.com/NicolasCruzzz/gyroforce_04_582-501MO/blob/main/esthetique/medias/collision_jeux_video.wav))
-### Accélération
-[power_up_jeux_video_propulsion_acceleration.wav](https://github.com/user-attachments/files/35623908/power_up_jeux_video_propulsion_acceleration.wav)
-### Traineaux neige
-[traineaux_glissant_sur_la_neige.wav](https://github.com/user-attachments/files/35623907/traineaux_glissant_sur_la_neige.wav)
-### Traineaux gazon
-[traineaux_glissant_sur_le_gazon.wav](https://github.com/user-attachments/files/35623905/traineaux_glissant_sur_le_gazon.wav)
-### Collision
-[collision_jeux_video.wav](https://github.com/user-attachments/files/35623904/collision_jeux_video.wav)
-### Power up
-[power_up_jeux_video_bulle.wav](https://github.com/user-attachments/files/35623903/power_up_jeux_video_bulle.wav)
 
+**Extraits sonores**
+
+#### Vent
+[vent_jeux_video_course.wav](esthetique/medias/vent_jeux_video_course.wav)
+
+#### Accélération
+[power_up_jeux_video_propulsion_acceleration.wav](https://github.com/user-attachments/files/35623908/power_up_jeux_video_propulsion_acceleration.wav)
+
+#### Traîneau sur la neige
+[traineaux_glissant_sur_la_neige.wav](https://github.com/user-attachments/files/35623907/traineaux_glissant_sur_la_neige.wav)
+
+#### Traîneau sur le gazon
+[traineaux_glissant_sur_le_gazon.wav](https://github.com/user-attachments/files/35623905/traineaux_glissant_sur_le_gazon.wav)
+
+#### Collision
+[collision_jeux_video.wav](https://github.com/user-attachments/files/35623904/collision_jeux_video.wav)
+
+#### Power-up
+[power_up_jeux_video_bulle.wav](https://github.com/user-attachments/files/35623903/power_up_jeux_video_bulle.wav)
 
 ### Conclusion
 
-La direction artistique de Gyroforce vise à créer une expérience visuelle et sonore cohérente avec le caractère compétitif et humoristique du projet. L'utilisation d'environnements colorés, d'une interface facilement compréhensible, d'effets visuels dynamiques et d'une ambiance sonore adaptée permettra de renforcer l'immersion des joueurs et de rendre l'expérience plus divertissante.
+La direction artistique de Gyroforce vise à créer une expérience visuelle et sonore cohérente avec le caractère compétitif et humoristique du projet. L'utilisation d'environnements 3D stylisés, d'un traîneau reconnaissable, d'obstacles originaux, d'une interface facilement compréhensible et d'effets visuels dynamiques permettra de renforcer l'immersion des joueurs et de rendre l'expérience plus divertissante.
 
 ### Crédit et outils utilisés
 
