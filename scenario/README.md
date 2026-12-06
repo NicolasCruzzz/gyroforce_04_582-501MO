@@ -84,3 +84,31 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Déclencher un pouvoir             | Le joueur portant le numéro de chaise (`1` à `4`) désigné active le pouvoir reçu sur son téléphone intelligent.       | Modification visible et durable du parcours (**Jungle** ou **Arctique**) avec rappel visuel du numéro/icône du joueur.                     | `SFX` cartoonesque et marqué propre au pouvoir déclenché.                                           | Transforme de façon permanente le tracé pour le reste de la manche, obligeant les deux équipes à s’adapter. |
 
 ---
+
+## Scène #3 : Fin de la course
+
+![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%233)
+
+**Ce que l’interacteur voit :**
+
+- Sur l’écran projeté : l’écran de victoire mettant en valeur l’équipe gagnante (**Team A** ou **Team B**), les joueurs (`1` à `4`) et les options pour relancer une manche ou revenir à l’accueil.
+- Sur son téléphone intelligent : l’affichage de fin de manche et les contrôles disponibles pour rejouer ou quitter/retourner au menu.
+- Dans l’espace : l’éclairage d’ambiance célébrant la fin de la course puis revenant à l’état d’accueil en cas de retour au menu.
+
+**Ce que l’interacteur entend :**
+
+- Une musique de victoire entraînante et des sons d’acclamation/applaudissements à l’arrivée des résultats.
+- Des `SFX` de validation ou de retour selon le choix de relancer une manche ou de retourner à l’accueil.
+
+### Tableau des automatisations
+
+| Déclenchement                        | Effet visuel                                                                                                                                         | Effet sonore                                                    | Effet interactif                                                         |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Arrivée d’une équipe en **Scène #2** | Affichage de l’écran de victoire avec l’équipe gagnante (**Team A** ou **Team B**), les numéros `1` à `4` et les choix _Rejouer_ / _Retour au menu_. | Musique de victoire et applaudissements diffusés dans l’espace. | Verrouille les contrôles de course et active les choix de fin de manche. |
+
+### Tableau des actions
+
+| Verbe d’action              | Condition / contexte                                                                                      | Effet visuel                                                                                            | Effet sonore                                                   | Effet interactif                                                                                                             |
+| --------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Choisir « Rejouer »         | Les joueurs ou l’hôte relancent une nouvelle manche (même carte ou alternance **Jungle** / **Arctique**). | Réinitialisation visuelle de la piste et retour au départ/décompte en conservant les équipes actuelles. | `SFX` de validation et transition vers la musique de course.   | Efface les modifications permanentes des pouvoirs de la manche précédente, replace les traîneaux et relance la **Scène #2**. |
+| Retourner au menu / Quitter | Les joueurs quittent les chaises `1` à `4` ou sélectionnent le retour à l’accueil.                        | Retour au menu d’accueil de la **Scène #1** et remise à zéro des emplacements de chaises (`1` à `4`).   | `SFX` de retour et transition douce vers la musique d’accueil. | Libère les associations téléphones/chaises et remet l’installation en attente d’une nouvelle session en **Scène #1**.        |
