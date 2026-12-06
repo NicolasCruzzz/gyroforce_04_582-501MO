@@ -56,19 +56,20 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 
 Le concept art permet de définir l'apparence des différents éléments visuels avant leur modélisation et leur intégration dans Unity.
 
-**Carte 1 — Jungle tropicale**
+**Carte 1 — Forêt montagneuse**
 
-Ambiance : une jungle tropicale colorée avec de grandes plantes, des cascades, des bouées et des obstacles surprenants.
+Ambiance : une forêt montagneuse entourée de grands sapins, de montagnes imposantes et de collines verdoyantes. Un chemin de terre traverse l'environnement et comporte des traces de pneus, des flaques d'eau et des objets mystérieux à découvrir.
 
-Éléments visuels :
+**Éléments visuels :**
 
-- Végétation abondante et colorée.
-- Cascades et rivières.
-- Bouées flottantes.
-- Troncs d'arbres et plantes géantes.
-- Passerelles et chemins en bois.
+- Grands sapins et arbres morts dispersés dans la forêt.
+- Montagnes rocheuses et collines verdoyantes en arrière-plan.
+- Chemin de terre avec des traces de pneus et des flaques de boue.
+- Rochers, fleurs et petites plantes qui bordent le parcours.
+- Bulles de pouvoir lumineuses avec des points d'interrogation.
 
-Couleurs dominantes : vert, bleu et jaune.
+**Couleurs dominantes :** vert, brun, gris et bleu pâle.
+<img width="1920" height="1080" alt="esthetique" src="https://github.com/user-attachments/assets/425704c5-6fe4-4789-9416-95ed60e6c686" />
 
 **Carte 2 — Montagne enneigée**
 
@@ -85,6 +86,7 @@ Ambiance : un environnement hivernal coloré avec de grandes montagnes enneigée
 - Tempêtes de neige.
 
 Couleurs dominantes : blanc, bleu pâle et turquoise.
+<img width="1672" height="941" alt="hiver" src="https://github.com/user-attachments/assets/8139e0ef-e0c1-4e5b-baeb-d1620db7d4e2" />
 
 **Le traîneau**
 
