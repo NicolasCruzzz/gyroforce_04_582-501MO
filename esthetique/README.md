@@ -62,7 +62,7 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 
 Le concept art permet de définir l'apparence des différents éléments visuels avant leur modélisation et leur intégration dans Unity.
 
-**Carte 1 — Forêt montagneuse**
+## **Carte 1 — Forêt montagneuse**
 
 Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant vers l'avant-plan. Le chemin présente des traces de pneus, des flaques de boue et différents éléments à découvrir pendant la course.
 
@@ -79,7 +79,7 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 <img width="1920" alt="Concept art de la forêt montagneuse" src="https://github.com/user-attachments/assets/425704c5-6fe4-4789-9416-95ed60e6c686" />
 
-**Carte 2 — Montagne enneigée**
+## **Carte 2 — Montagne enneigée**
 
 Ambiance : un environnement hivernal coloré composé de grandes montagnes enneigées, de sapins et de formations glacées. Le parcours descend à travers les montagnes et propose différentes zones de glissade ainsi que des obstacles surprenants.
 
@@ -97,7 +97,7 @@ Ambiance : un environnement hivernal coloré composé de grandes montagnes ennei
 
 <img width="1672" alt="Concept art de la montagne enneigée" src="https://github.com/user-attachments/assets/8139e0ef-e0c1-4e5b-baeb-d1620db7d4e2" />
 
-**Le traîneau**
+## **Le traîneau**
 
 Le traîneau possède un design cartoon simple et reconnaissable. Il est conçu pour accueillir quatre joueurs et possède une structure principalement composée de bois et de pièces métalliques. Des patins permettent son déplacement sur les différentes surfaces.
 
@@ -107,7 +107,7 @@ Son style doit rester cohérent avec l'univers humoristique et coloré de Gyrofo
 
 <img width="1672" alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
 
-**Les pouvoirs**
+## **Les pouvoirs**
 
 Chaque pouvoir possède une identité visuelle distincte afin que les joueurs puissent rapidement comprendre son effet.
 
@@ -181,15 +181,6 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 - Musique : musiques des deux environnements.
 - Ambiance : sons environnementaux continus.
 - Effets sonores : collisions, pouvoirs et accélérations.
-
-**Sources sonores**
-
-Quelques plateformes permettant de trouver des ressources audio :
-
-- Freesound — effets sonores et ambiances.
-- Pixabay Sound Effects — effets sonores.
-- Mixkit — effets sonores gratuits.
-- Pixabay Music — musiques d'ambiance.
 
 **Extraits sonores**
 
