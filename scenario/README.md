@@ -19,90 +19,34 @@ Retour visuel et sensoriel
 Le scénarimage doit inclure des annotations ou des visuels montrant les réponses visuelles, sonores ou tactiles à chaque interaction. Cela peut inclure des changements d’éclairage, des transitions vidéo, ou des effets sonores qui réagissent aux actions de l’utilisateur.
 -->
 
-## Scène #1.1 : Introduction (actions)
+## Scène #1 : Introduction et assignation des chaises
 
-| Verbe Action | Condition de déclenchement  | Effet visuel | Effet sonore | Effet interactif |
-| :-------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------- |
-| Entrer et regarder l'accueil            | Des joueurs arrivent dans la zone de l'installation et regardent l'écran principal.                                                            | Affichage du menu d'accueil **Gyroforce** (logo, animation d'arrière-plan cartoonesque, invite à démarrer et à rejoindre les chaises **Team A** / **Team B**).                            | Musique d'accueil entraînante et humoristique diffusée sur les 4 haut-parleurs ; sons d'ambiance légers.              | L'installation est prête à recevoir les interactions ; l'écran attend l'action de démarrage.                                      |
-| Démarrer la configuration               | Un joueur/hôte actionne le démarrage depuis le menu d'accueil (ex. : appui sur un bouton du téléphone intelligent).                            | Transition du menu d'accueil vers l'écran de sélection des chaises (**Team A : 1–4** à gauche, **Team B : 1–4** à droite), avec emplacements vides/disponibles.                           | Son de validation/confirmation de menu (`SFX` dynamique) et montée légère de l'énergie musicale.                      | Passage de l'état _Menu d'accueil_ à l'état _Assignation des chaises (1 à 4)_.                                                    |
-| S'asseoir et choisir un chiffre (1 à 4) | Le joueur est assis sur la chaise `1`, `2`, `3` ou `4` de **Team A** ou **Team B** et navigue/valide le chiffre correspondant sur l'interface. | Le slot correspondant (`1`–`4`) dans **Team A** ou **Team B** s'illumine, affiche le numéro choisi et passe en statut _Prêt / Assigné_ (ou clignote en rouge si le numéro est déjà pris). | Son de sélection à chaque changement de chiffre, puis `SFX` de verrouillage/confirmation quand le chiffre est validé. | Associe le joueur/le téléphone intelligent à l'équipe (`A` ou `B`) et au numéro de chaise (`1` à `4`) pour la suite de la partie. |
-| Changer ou annuler son chiffre          | Avant le lancement de la course, le joueur modifie son choix ou annule sa sélection.                                                           | Le slot revient à l'état non verrouillé et le nouveau numéro est mis en surbrillance.                                                                                                     | Petit son d'annulation ou de déverrouillage discret.                                                                  | Libère le numéro précédent dans l'équipe et met à jour l'état de préparation.                                                     |
-| Lancer la partie (tous prêts)           | Tous les joueurs (ou tous les joueurs actifs selon le mode choisi) ont sélectionné leur chiffre et sont prêts.                                 | Tous les slots passent au vert/actif, affichage d'un bandeau _Équipes prêtes_ + compte à rebours (`3, 2, 1, PARTEZ !`), puis transition vers la scène de course.                          | `SFX` de validation collective, jingle/compte à rebours rythmé et transition musicale vers le thème de course.        | Verrouille les sélections de chaises et charge la scène de jeu (carte Jungle ou arctique).                                        |
-
-## Scène #2.1 : Course (actions)
-
-| Verbe Action | Condition de déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| :-------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Démarrer la course                                  | La Scène #1 se termine après le compte à rebours (`3, 2, 1, PARTEZ !`).                                                            | Affichage de la carte choisie (Jungle avec bouées ou Arctique), des deux traîneaux (**Team A** et **Team B**) sur la ligne de départ et de l'interface de course (progression, indicateurs des joueurs 1 à 4).        | Musique de course rythmée et humoristique diffusée sur les 4 haut-parleurs ; coup de sifflet ou corne de départ.              | Les traîneaux commencent à avancer à leur vitesse lente de base et les contrôles du téléphone intelligent deviennent actifs.                         |
-| Incliner le téléphone intelligent (gauche / droite) | Pendant la course, un ou plusieurs joueurs inclinent leur téléphone intelligent tenue à l'horizontale vers la gauche ou la droite. | Le traîneau de l'équipe pivote et se déplace latéralement sur la piste selon la résultante des inclinaisons ; les personnages à bord se penchent dans la direction du virage.                                         | Bruit de glisse sur le sable/l'herbe ou frottement des patins qui varie selon l'angle du virage.                              | Applique une force directionnelle latérale au traîneau de l'équipe (**Team A** ou **Team B**).                                                       |
-| Maintenir le bouton d'accélération (`A`)            | Pendant la course, de 1 à 4 joueurs d'une même équipe maintiennent la touche `A` enfoncée simultanément.                           | Plus il y a de joueurs qui appuient sur `A`, plus le traîneau gagne en vitesse et affiche des effets visuels d'accélération (traînée de vitesse, poussière/éclaboussures, jauge d'effort d'équipe remplie).           | Montée progressive du son de vitesse/vent et effet d'accélération dynamique proportionnel au nombre de boutons `A` maintenus. | Augmente la vitesse de déplacement du traîneau par paliers selon le nombre de coéquipiers (1/4, 2/4, 3/4 ou 4/4) qui maintiennent `A`.               |
-| Percuter un obstacle ou sortir de la trajectoire    | Pendant la course, un traîneau heurte un élément du décor, une bouée (Jungle) ou un obstacle créé sur le parcours.                 | Secousse de caméra, animation cartoonesque de rebond/collision et perte temporaire d'élan du traîneau.                                                                                                                | `SFX` humoristique d'impact/collision et décélération brève.                                                                  | Ralentit momentanément le traîneau et le repousse légèrement sur la piste sans interrompre la course.                                                |
-| Ramasser un pouvoir sur le parcours                 | Le traîneau d'une équipe traverse une caisse/zone de pouvoir sur la piste.                                                         | Animation d'obtention de pouvoir, tirage aléatoire affiché à l'écran associant le pouvoir au **numéro de chaise (`1`, `2`, `3` ou `4`)** d'un joueur de l'équipe.                                                     | `SFX` de collecte et petit jingle d'alerte indiquant le numéro du joueur désigné.                                             | Attribue aléatoirement le pouvoir à l'un des 4 joueurs de l'équipe et lie son activation au numéro de sa chaise.                                     |
-| Activer un pouvoir (joueur désigné)                 | Le joueur portant le numéro désigné (`1` à `4`) déclenche son pouvoir sur sa téléphone intelligent.                                | Transformation visible et permanente du parcours devant ou derrière les traîneaux (apparition d'obstacles, déviation de voie, modification de surface dans la Jungle ou l'arctique) avec icône du joueur déclencheur. | `SFX` spectaculaire et cartoonesque propre au pouvoir activé, audible dans toute la salle.                                    | Modifie durablement l'état du circuit pour le reste de la manche, forçant **Team A** et **Team B** à adapter leur trajectoire et leur communication. |
-| Franchir la ligne d'arrivée                         | Le premier traîneau (**Team A** ou **Team B**) traverse la ligne d'arrivée.                                                        | Ralentissement dramatique / arrêt sur image festif, confettis ou effet de victoire autour du traîneau gagnant, puis transition vers la Scène #3.                                                                      | Fanfare de fin de course, bruit de franchissement de ligne et baisse progressive de la musique de course.                     | Termine la course, enregistre l'équipe gagnante et bascule vers la **Scène #3 : Fin de la course**.                                                  |
-
-## Scène #3.1 : Fin de la course
-
-| Verbe Action | Condition de déclenchement | Effet visuel  | Effet sonore | Effet interactif |
-| :----------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Afficher les résultats de la course        | La Scène #2 se termine dès qu'une équipe franchit la ligne d'arrivée.                                                                     | Affichage du podium/écran de victoire mettant en avant l'équipe gagnante (**Team A** ou **Team B**), les 4 numéros de chaises (`1` à `4`) de chaque équipe, le temps/classement et les actions marquantes. | Musique de victoire entraînante et applauses/acclamations diffusés sur les 4 haut-parleurs. | Verrouille les contrôles de course et affiche les options de fin de partie (rejouer ou retourner à l'accueil).                                       |
-| Sélectionner « Rejouer » (nouvelle manche) | Les joueurs ou l'hôte choisissent de relancer une course (sur la même carte ou en changeant entre Jungle et Arctique).                    | Transition visuelle de réinitialisation de la piste et retour au décompte de départ (ou à l'écran de choix rapide) en conservant les équipes actuelles.                                                    | `SFX` de validation de menu et relance de la transition musicale vers la course.            | Réinitialise le parcours (efface les modifications permanentes des pouvoirs), replace les traîneaux au départ et relance la **Scène #2**.            |
-| Sélectionner « Retour au menu » / Quitter  | Les joueurs terminent leur session et quittent les chaises `1` à `4` de **Team A** et **Team B**, ou sélectionnent le retour à l'accueil. | Transition vers le menu d'accueil de la **Scène #1** avec réinitialisation de tous les emplacements de chaises (`1`–`4`).                                                                                  | `SFX` de retour et transition douce vers la musique d'accueil de la salle.                  | Libère toutes les associations téléphone intelligent/chaises et remet l'installation en attente d'un nouveau groupe de joueurs dans la **Scène #1**. |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%231)
 
 **Ce que l’interacteur voit :**
 
-- ...
+- Sur l’écran projeté : le titre **Gyroforce**, un décor humoristique et cartoonesque, l’invite à scanner le code QR avec son téléphone intelligent, puis la grille des chaises numérotées `1` à `4` pour **Team A** (à gauche) et **Team B** (à droite), ainsi qu’un compte à rebours (`3, 2, 1, PARTEZ !`) une fois tout le monde prêt.
+- Sur son téléphone intelligent : la manette web après scan du code QR, permettant de démarrer la configuration, de choisir et valider un numéro de chaise (`1` à `4`) et de voir son statut de préparation.
+- Dans l’espace : l’éclairage d’ambiance du studio (bâtons lumineux et lumière de plafond) en mode d’accueil/préparation.
 
 **Ce que l’interacteur entend :**
 
-- ...
+- Une musique d’accueil entraînante et humoristique diffusée sur les haut-parleurs, accompagnée de sons d’ambiance légers.
+- Des effets sonores (`SFX`) de navigation, de sélection, de verrouillage de numéro de chaise, de validation collective et de compte à rebours vers la course.
 
-### Scène #1.1 : Introduction (automatisations)
+### Tableau des automatisations
 
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
+| Déclenchement                                                         | Effet visuel                                                                                                                                       | Effet sonore                                                                                                    | Effet interactif                                                                                        |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Arrivée de joueurs dans la zone et état d’attente initial             | Affichage du menu d’accueil **Gyroforce** avec animation d’arrière-plan, code QR visible et répartition suggérée vers **Team A** et **Team B**.    | Diffusion en boucle de la musique d’accueil et d’une ambiance sonore légère.                                    | L’installation est en attente d’une première interaction pour lancer la configuration.                  |
+| Tous les joueurs actifs ont choisi et validé leur chiffre (`1` à `4`) | Tous les emplacements sélectionnés passent au vert/actif, affichage d’un bandeau _Équipes prêtes_ suivi du compte à rebours (`3, 2, 1, PARTEZ !`). | `SFX` de validation collective, jingle de compte à rebours et transition progressive vers la musique de course. | Verrouille les sélections de chaises et déclenche le passage automatique vers la **Scène #2 : Course**. |
 
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+### Tableau des actions
 
-### Scène #2.1 : Course (automatisations)
+| Verbe d’action                  | Condition / contexte                                                                                                                   | Effet visuel                                                                                                                             | Effet sonore                                                               | Effet interactif                                                                                            |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Scanner et démarrer             | Un joueur/hôte scanne le code QR avec son téléphone intelligent et lance la configuration depuis l’accueil.                            | Transition du menu d’accueil vers l’écran de sélection des chaises (**Team A : 1–4** à gauche, **Team B : 1–4** à droite).               | `SFX` de confirmation de menu et légère montée de l’énergie musicale.      | Fait passer l’installation de l’état _Menu d’accueil_ à l’état _Assignation des chaises (1 à 4)_.           |
+| Choisir un chiffre (`1` à `4`)  | Le joueur est assis sur la chaise `1`, `2`, `3` ou `4` de **Team A** ou **Team B** et valide son numéro sur son téléphone intelligent. | Le slot (`1`–`4`) dans **Team A** ou **Team B** s’illumine et passe en statut _Prêt / Assigné_ (ou clignote si le numéro est déjà pris). | Son de sélection lors du choix puis `SFX` de verrouillage à la validation. | Associe le téléphone intelligent du joueur à son équipe (`A` ou `B`) et à son numéro de chaise (`1` à `4`). |
+| Modifier ou annuler son chiffre | Avant le départ de la course, le joueur change de numéro ou annule sa sélection sur son téléphone intelligent.                         | Le slot précédent redevient disponible et le nouveau choix est mis en évidence.                                                          | Petit `SFX` d’annulation ou de déverrouillage discret.                     | Libère le numéro précédent dans l’équipe et met à jour l’état de préparation.                               |
 
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
-
-### Scène #3.1 : Fin de la course (automatisations)
-
-| Déclenchement | Effet visuel | Effet sonore | Effet interactif |
-| ------------- | ------------ | ------------ | ---------------- |
-|               |              |              |                  |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
-
-### Scène #1.1 : Introduction (actions)
-
-| Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
-| -------------- | -------------------- | ------------ | ------------ | ---------------- |
-|                |                      |              |              |                  |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
-
-### Scène #2.1 : Course (actions)
-
-| Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
-| -------------- | -------------------- | ------------ | ------------ | ---------------- |
-|                |                      |              |              |                  |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
-
-### Scène #3.1 : Fin de la course (actions)
-
-| Verbe d’action | Condition / contexte | Effet visuel | Effet sonore | Effet interactif |
-| -------------- | -------------------- | ------------ | ------------ | ---------------- |
-|                |                      |              |              |                  |
-
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage)
+---
