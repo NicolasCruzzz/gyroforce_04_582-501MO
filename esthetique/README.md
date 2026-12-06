@@ -1,3 +1,4 @@
+
 # Esthétique
 
 ## 🎨 Esthétique — Gyroforce
@@ -91,6 +92,7 @@ Couleurs dominantes : blanc, bleu pâle et turquoise.
 **Le traîneau**
 
 Le traîneau possède un design cartoon simple et reconnaissable. Son apparence doit correspondre à l'univers humoristique du jeu tout en restant cohérente avec les deux environnements.
+<img width="1672" height="941" alt="Traîneau quatre places stylisé" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
 
 **Les pouvoirs**
 
