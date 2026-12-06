@@ -163,7 +163,7 @@ L'environnement sonore contribue à renforcer l'impression de vitesse, de compé
 | Son | Déclencheur |
 |---|---|
 | Cloche de départ | Début de la course |
-| Accélération | Utilisation de la touche A |
+| Accélération | Utilisation du pouvoir |
 | Glissade | Virage ou déplacement brusque |
 | Collision | Contact avec un obstacle |
 | Obtention d'un pouvoir | Récupération d'un pouvoir |
