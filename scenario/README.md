@@ -50,3 +50,37 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 | Modifier ou annuler son chiffre | Avant le départ de la course, le joueur change de numéro ou annule sa sélection sur son téléphone intelligent.                         | Le slot précédent redevient disponible et le nouveau choix est mis en évidence.                                                          | Petit `SFX` d’annulation ou de déverrouillage discret.                     | Libère le numéro précédent dans l’équipe et met à jour l’état de préparation.                               |
 
 ---
+
+## Scène #2 : Course
+
+![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%232)
+
+**Ce que l’interacteur voit :**
+
+- Sur l’écran projeté : la carte choisie (**Jungle** ou **Arctique**), les traîneaux de **Team A** et **Team B**, les indicateurs des joueurs `1` à `4`, les effets de vitesse et de collision, l’annonce du numéro de chaise (`1` à `4`) tiré au sort pour un pouvoir, les modifications permanentes du parcours et la ligne d’arrivée.
+- Sur son téléphone intelligent : les commandes actives de course (inclinaison du téléphone tenu à l’horizontale pour diriger, maintien du bouton `A` pour accélérer, et déclenchement du pouvoir lorsqu’il est attribué à son numéro de chaise).
+- Dans l’espace : les bâtons lumineux et l’éclairage d’ambiance réagissant au rythme de la course et aux événements.
+
+**Ce que l’interacteur entend :**
+
+- Une musique de course rythmée et humoristique sur les haut-parleurs, lancée par un signal de départ.
+- Des `SFX` de glisse latérale selon l’inclinaison, une montée progressive du son de vitesse selon le nombre de boutons `A` maintenus, des impacts/collisions, la collecte et l’activation des pouvoirs, puis la fanfare d’arrivée.
+
+### Tableau des automatisations
+
+| Déclenchement                                         | Effet visuel                                                                                                                  | Effet sonore                                                                                                               | Effet interactif                                                                                |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Fin du compte à rebours de la **Scène #1**            | Apparition de la piste (**Jungle** ou **Arctique**), des traîneaux de **Team A** et **Team B** au départ et du HUD de course. | Signal de départ et démarrage de la musique de course.                                                                     | Les traîneaux avancent à leur vitesse lente de base et les contrôles mobiles deviennent actifs. |
+| Collision contre un obstacle ou sortie de trajectoire | Un traîneau heurte un obstacle ou sort de la piste dans la **Jungle** ou l’**Arctique**.                                      | Secousse de caméra, animation cartoonesque de rebond/collision et perte temporaire d’élan.                                 | `SFX` humoristique de collision et décélération brève.                                          | Ralentit momentanément le traîneau et le replace/repousse sur la piste sans couper la course.         |
+| Passage sur une zone/caisse de pouvoir                | Le traîneau d’une équipe ramasse un pouvoir sur le parcours.                                                                  | Animation d’obtention et affichage du tirage aléatoire associant le pouvoir à un numéro de chaise (`1` à `4`) de l’équipe. | `SFX` de collecte et jingle d’alerte désignant le numéro du joueur.                             | Attribue aléatoirement le pouvoir à l’un des 4 joueurs de l’équipe et lie son activation à ce numéro. |
+| Franchissement de la ligne d’arrivée par un traîneau  | **Team A** ou **Team B** passe la ligne d’arrivée en premier.                                                                 | Effet festif/ralenti autour du traîneau gagnant, confettis et transition vers la **Scène #3**.                             | Fanfare de fin de course, bruit de franchissement et baisse de la musique de course.            | Clôture la course, enregistre l’équipe gagnante et bascule vers la **Scène #3 : Fin de la course**.   |
+
+### Tableau des actions
+
+| Verbe d’action                    | Condition / contexte                                                                                                  | Effet visuel                                                                                                                               | Effet sonore                                                                                        | Effet interactif                                                                                            |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Incliner le téléphone intelligent | Pendant la course, un ou plusieurs joueurs inclinent leur téléphone tenu à l’horizontale vers la gauche ou la droite. | Le traîneau pivote et se déplace latéralement selon la résultante des inclinaisons ; les personnages à bord se penchent.                   | Son de glisse/frottement modulé par l’angle d’inclinaison.                                          | Applique une poussée latérale au traîneau de **Team A** ou **Team B**.                                      |
+| Maintenir la touche `A`           | Pendant la course, de 1 à 4 coéquipiers maintiennent `A` enfoncé simultanément sur leur téléphone intelligent.        | Augmentation de la vitesse, traînées visuelles, projections de décor et jauge d’effort d’équipe remplie selon le nombre de joueurs actifs. | Montée progressive du son de vitesse/vent selon le nombre de boutons `A` maintenus (`1/4` à `4/4`). | Accélère le traîneau par paliers proportionnels au nombre de joueurs de l’équipe qui maintiennent `A`.      |
+| Déclencher un pouvoir             | Le joueur portant le numéro de chaise (`1` à `4`) désigné active le pouvoir reçu sur son téléphone intelligent.       | Modification visible et durable du parcours (**Jungle** ou **Arctique**) avec rappel visuel du numéro/icône du joueur.                     | `SFX` cartoonesque et marqué propre au pouvoir déclenché.                                           | Transforme de façon permanente le tracé pour le reste de la manche, obligeant les deux équipes à s’adapter. |
+
+---
