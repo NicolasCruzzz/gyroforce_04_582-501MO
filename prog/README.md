@@ -2,10 +2,9 @@
 
 ...
 
-<iframe width="560" height="315"
-  src="https://www.youtube.com/embed/ABWCq8j8qys?si=prydXi1QfvX2tqLw"
-  title="YouTube video"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
+### Test du téléphone
 
+<video controls preload="metadata" width="560" style="max-width: 100%">
+  <source src="prog/media/test_telephone_tournes.mp4" type="video/mp4">
+  Votre navigateur ne prend pas en charge la lecture vidéo.
+</video>
