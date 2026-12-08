@@ -4,7 +4,7 @@
 
 | Équipement                                      | Description                                                                             |
 | :---------------------------------------------- | :-------------------------------------------------------------------------------------- |
-| Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 3070 (minimum)                              |
+| Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 2080 SUPER(minimum)                              |
 | Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 90u                                           |
 | Appareils mobiles des joueurs (1 à 6)           | Téléphones intelligents ou tablettes                                                    |
 | Point d’accès / routeur sans fil (1)            | Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle. |
@@ -49,19 +49,8 @@
 
 ## Budget
 
-| Nom produit             | Coût produit | Lien du produit |
-| Chariot d'ordi | 286.72$ | [lien amazon](https://www.amazon.ca/AV-Adjustable-Computer-Keyboard-Workstation/dp/B0H3SYH2FN/ref=sr_1_2_sspa?crid=3003M4L24QMXG&dib=eyJ2IjoiMSJ9.ldVA0Wf11JdvavPYpgajOJ531f44SX_cCC5zs68vgTiLqAihgo9Yh-xYAGNMbe0t25Jv1YTLA4pyWRzFHI0mOdEVqTGP5fG2rdIqD1bPAehLHPvuEgTe6Z9hnI62Ga_EGlGO7QCfb8QYugKgmIZ2eeq8MlhhiiWXT98pWbkzfl4e6ytsmP9NRWUZ5kJwTSXlJx4L1uJV9x12JuUlyByuIOBew1Sp7MSxdlKMJ7TG8utxju_V1yLJ7lxFexCEz3dutlZ_h-tVniPR29cJLZtficIdXPg4IHlPZ-HR3-6wBr8.uN4eLElkrRAtE0XWfzm8m6mNItVuA9mnZrP7Mz0qxVc&dib_tag=se&keywords=chariot%2Bordi&qid=1796756182&sprefix=chariot%2Bordi%2B%2Caps%2C237&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1) |
-| Ordinateur de tour              | 1,569.00$             | [lien newegg](https://www.newegg.ca/p/3D5-008D-00003?Item=9SIB4UJKS72024&cm_sp=SP-_-4022487-_--_-3-_-9SIB4UJKS72024-_-rtx%203070%20prebuilt-_-3070|prebuilt-_-2) |
-| Vidéoprojecteur                        |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|    Extensions           |              |                 |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-| Abonnement NGrok 2 mois |              | --------------- |
-| Budget total            |
+| Nom produit                                                          | Coût produit                                                                                                                                       | Lien du produit                                                                                                    
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Point d’accès / routeur sans fil (1)	                                                         | 99,98$                                                                                                                                     | [lien amazon](https://www.amazon.ca/TP-Link-AX3000-Router-Archer-AX55/dp/B09G5W9R6R/ref=sr_1_6?crid=38B3LTTR98V53&dib=eyJ2IjoiMSJ9.Vhhm4Gn7J-MrVKvDeKEKLbHr-fMxOqfQ20mOAzMgE7nbGNJb8DM7ayXGNpDuTi4F2vkzDsuHxXM8wrNLRpwnowKwkEGzlsoz6oOjFIrJH2QBal0DDUxGuljo4mCT8YB7sT7pkSfUlp_QbggprRh1SWmDI4fdb84hdApFWcfVPHBjhCykBmedykYJ1MYh-a9ysARIr952acUKtm3WrEn86wK9ZtYfE2V8YUoYtVvzc-vqTTD0XrCdK6uaSOXg3RiBSqApQ-9Bs3nNf7ZA4UTdzq1a0Ls7E0a7bth0TBzXVt8.iFmLPKyAiQk-UVGfDhjJHLiLeECjuiFStuMxb0-Znlo&dib_tag=se&keywords=router%2Bsans%2Bfil&qid=1796760103&sprefix=router%2Bsans%2Bfil%2B%2Caps%2C103&sr=8-6&th=1)                                                                                                   
+|  Abonnement 2 mois NGrok (Pay-as-you-go) | 20$ (USD) / mois | [lien ngrok](https://ngrok.com/pricing) |
+| Budget total |140 + tax | - |
