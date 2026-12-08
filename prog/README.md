@@ -1,7 +1,5 @@
 # Programmation
 
-...
-
 ### Test rotation sans téléphone
 
 <video controls preload="metadata" width="560" style="max-width: 100%">

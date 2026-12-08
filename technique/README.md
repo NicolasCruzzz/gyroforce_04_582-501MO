@@ -1,7 +1,5 @@
 # Technique
 
-## Technique
-
 ### Équipements
 
 | Équipement                                      | Description                                                                             |
