@@ -4,23 +4,25 @@
 
 ### Équipements
 
-- **Station de contrôle mobile (1) :** Ordinateur sur chariot — NVIDIA GeForce GTX 3070 (minimum)
-- **Vidéoprojecteur (1) :** Projecteur grand format — Epson PowerLite 90u
-- **Appareils mobiles des joueurs (1 à 6) :** Téléphones intelligents ou tablettes
-- **Point d’accès / routeur sans fil (1) :** Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle.
-- **Enceintes actives (2 à 4) :** Haut-parleurs amplifiés — Genelec 8020D
-- **Émetteur et récepteur vidéo (1 paire) :** Émetteur et récepteur vidéo
-- **Câblage réseau RJ45 / Ethernet (3 à 4) :** Câbles Ethernet — 3 à 4
-- **Liaison vidéo filaire (1) :** Câble HDMI ou DisplayPort pour afficher la projection
-- **Liaison audio symétrique (2) :** Câbles XLR pour le signal sonore vers les enceintes amplifiées.
-- **Câbles secteur :** Câbles d’alimentation
-- **Distribution électrique (multiprise / rallonge) :** Multiprise / rallonge électrique
-- **Projecteur de plafond American DJ :** Luminaire de plafond — American DJ
-- **Barres / tubes lumineux LED (2 à 4) :** Tubes LED — 9,5 pouces (personnalisés)
-- **Contrôleur / interface lumineuse (1) :** Rallonges lumineuses — 2 à 4
-- **Câbles d’extension lumineux (2 à 4) :** Rallonges permettant d’espacer les luminaires selon la configuration de l’espace.
-- **Bloc d’alimentation du contrôleur lumineux (1) :** Alimentation pour contrôleur lumineux
-- **Barrières rétractables (2) :** Empêcher des passants à travers la projection
+| Équipement                                      | Description                                                                             |
+| :---------------------------------------------- | :-------------------------------------------------------------------------------------- |
+| Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 3070 (minimum)                              |
+| Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 90u                                           |
+| Appareils mobiles des joueurs (1 à 6)           | Téléphones intelligents ou tablettes                                                    |
+| Point d’accès / routeur sans fil (1)            | Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle. |
+| Enceintes actives (2 à 4)                       | Haut-parleurs amplifiés — Genelec 8020D                                                 |
+| Émetteur et récepteur vidéo (1 paire)           | Émetteur et récepteur vidéo                                                             |
+| Câblage réseau RJ45 / Ethernet (3 à 4)          | Câbles Ethernet 10 mètres                                                               |
+| Liaison vidéo filaire (1)                       | Câble HDMI ou DisplayPort pour afficher la projection                                   |
+| Liaison audio symétrique (2)                    | Câbles XLR pour le signal sonore vers les enceintes amplifiées.                         |
+| Câbles secteur (4 à 5)                          | Câbles d’alimentation                                                                   |
+| Distribution électrique (multiprise / rallonge) | Multiprise / rallonge électrique                                                        |
+| Lumière DEL plate et colorée (2)                | DEL American DJ 5P HEX                                                                  |
+| Barres / tubes lumineux LED (2 à 4)             | Tubes LED — 9,5 pouces (personnalisés)                                                  |
+| Contrôleur / interface lumineuse (1)            | Boîtier de contrôle lumineux — BC204                                                    |
+| Câbles d’extension lumineux (2 à 4)             | Rallonges permettant d’espacer les luminaires selon la configuration de l’espace.       |
+| Bloc d’alimentation du contrôleur lumineux (1)  | Alimentation pour contrôleur lumineux                                                   |
+| Barrières rétractables (2)                      | Empêcher des passants à travers la projection                                           |
 
 ### Logiciels
 
@@ -48,3 +50,20 @@
 ![angle 5](\medias\plans_2D\plan_2D_5.png)
 
 ## Budget
+
+| Nom produit             | Coût produit | Lien du produit |
+| :---------------------- | :----------- | --------------- |
+| Extensions              |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+|                         |              | --------------- |
+| Abonnement NGrok 2 mois |              | --------------- |
