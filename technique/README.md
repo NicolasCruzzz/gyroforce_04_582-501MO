@@ -37,15 +37,15 @@
 
 ## Plans d'implantation 2D
 
-![](\medias\)
+![](medias\plan_2D.png)
 
 ## Plans d'implantation 3D
 
-![angle 1](\medias\plans_2D\plan_2D_1.png)
-![angle 2](\medias\plans_2D\plan_2D_2.png)
-![angle 3](\medias\plans_2D\plan_2D_3.png)
-![angle 4](\medias\plans_2D\plan_2D_4.png)
-![angle 5](\medias\plans_2D\plan_2D_5.png)
+![angle 1](medias\plans_3D\plan_3D_1.png)
+![angle 2](medias\plans_3D\plan_3D_2.png)
+![angle 3](medias\plans_3D\plan_3D_3.png)
+![angle 4](medias\plans_3D\plan_3D_4.png)
+![angle 5](medias\plans_3D\plan_3D_5.png)
 
 ## Budget
 
@@ -54,3 +54,5 @@
 | Point d’accès / routeur sans fil (1)	                                                         | 99,98$                                                                                                                                     | [lien amazon](https://www.amazon.ca/TP-Link-AX3000-Router-Archer-AX55/dp/B09G5W9R6R/ref=sr_1_6?crid=38B3LTTR98V53&dib=eyJ2IjoiMSJ9.Vhhm4Gn7J-MrVKvDeKEKLbHr-fMxOqfQ20mOAzMgE7nbGNJb8DM7ayXGNpDuTi4F2vkzDsuHxXM8wrNLRpwnowKwkEGzlsoz6oOjFIrJH2QBal0DDUxGuljo4mCT8YB7sT7pkSfUlp_QbggprRh1SWmDI4fdb84hdApFWcfVPHBjhCykBmedykYJ1MYh-a9ysARIr952acUKtm3WrEn86wK9ZtYfE2V8YUoYtVvzc-vqTTD0XrCdK6uaSOXg3RiBSqApQ-9Bs3nNf7ZA4UTdzq1a0Ls7E0a7bth0TBzXVt8.iFmLPKyAiQk-UVGfDhjJHLiLeECjuiFStuMxb0-Znlo&dib_tag=se&keywords=router%2Bsans%2Bfil&qid=1796760103&sprefix=router%2Bsans%2Bfil%2B%2Caps%2C103&sr=8-6&th=1)                                                                                                   
 |  Abonnement 2 mois NGrok (Pay-as-you-go) | 20$ (USD) / mois | [lien ngrok](https://ngrok.com/pricing) |
 | Budget total |140 + tax | - |
+
+##### *Le reste de l'équipement peut se faire emprunter dans le magasin de TIM*
