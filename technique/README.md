@@ -33,8 +33,18 @@
 
 ## Synoptique
 
-## Plans d'implantation 2D et 3D
+![](medias\synoptique_v2.png)
 
-![Maquette 2D](plan_2D.png)
+## Plans d'implantation 2D
+
+![](\medias\)
+
+## Plans d'implantation 3D
+
+![angle 1](\medias\plans_2D\plan_2D_1.png)
+![angle 2](\medias\plans_2D\plan_2D_2.png)
+![angle 3](\medias\plans_2D\plan_2D_3.png)
+![angle 4](\medias\plans_2D\plan_2D_4.png)
+![angle 5](\medias\plans_2D\plan_2D_5.png)
 
 ## Budget
