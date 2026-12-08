@@ -50,18 +50,18 @@
 ## Budget
 
 | Nom produit             | Coût produit | Lien du produit |
-| :---------------------- | :----------- | --------------- |
-| Extensions              |              | --------------- |
+| Chariot d'ordi | 286.72$ | [lien amazon](https://www.amazon.ca/AV-Adjustable-Computer-Keyboard-Workstation/dp/B0H3SYH2FN/ref=sr_1_2_sspa?crid=3003M4L24QMXG&dib=eyJ2IjoiMSJ9.ldVA0Wf11JdvavPYpgajOJ531f44SX_cCC5zs68vgTiLqAihgo9Yh-xYAGNMbe0t25Jv1YTLA4pyWRzFHI0mOdEVqTGP5fG2rdIqD1bPAehLHPvuEgTe6Z9hnI62Ga_EGlGO7QCfb8QYugKgmIZ2eeq8MlhhiiWXT98pWbkzfl4e6ytsmP9NRWUZ5kJwTSXlJx4L1uJV9x12JuUlyByuIOBew1Sp7MSxdlKMJ7TG8utxju_V1yLJ7lxFexCEz3dutlZ_h-tVniPR29cJLZtficIdXPg4IHlPZ-HR3-6wBr8.uN4eLElkrRAtE0XWfzm8m6mNItVuA9mnZrP7Mz0qxVc&dib_tag=se&keywords=chariot%2Bordi&qid=1796756182&sprefix=chariot%2Bordi%2B%2Caps%2C237&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1) |
+| Ordinateur de tour              | 1,569.00$             | [lien newegg](https://www.newegg.ca/p/3D5-008D-00003?Item=9SIB4UJKS72024&cm_sp=SP-_-4022487-_--_-3-_-9SIB4UJKS72024-_-rtx%203070%20prebuilt-_-3070|prebuilt-_-2) |
+| Vidéoprojecteur                        |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
-|                         |              | --------------- |
+|    Extensions           |              |                 |
 |                         |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
 |                         |              | --------------- |
 | Abonnement NGrok 2 mois |              | --------------- |
+| Budget total            |
