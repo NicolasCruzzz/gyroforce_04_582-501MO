@@ -4,7 +4,7 @@
 
 ### Équipements
 
-- **Station de contrôle mobile (1) :** Poste informatique installé sur un chariot faisant tourner Unity afin de piloter la partie, les connexions des joueurs et l’affichage.
+- **Station de contrôle mobile (1) :** Ordinateur sur chariot — NVIDIA GeForce GTX 3070 (minimum)
 - **Vidéoprojecteur (1) :** Appareil de projection grand format diffusant l’aire de jeu commune sur un mur ou un écran.
 - **Appareils mobiles des joueurs (1 à 6) :** Téléphones intelligents ou tablettes servant de manettes sans fil via le réseau local.
 - **Point d’accès / routeur sans fil (1) :** Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle.
