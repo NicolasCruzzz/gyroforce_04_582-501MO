@@ -185,22 +185,22 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 **Extraits sonores**
 
 #### Vent
-[vent_jeux_video_course.wav](esthetique/medias/vent_jeux_video_course.wav)
+<audio controls preload="metadata" src="esthetique/medias/vent_jeux_video_course.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Accélération
-[power_up_jeux_video_propulsion_acceleration.wav](https://github.com/user-attachments/files/35623908/power_up_jeux_video_propulsion_acceleration.wav)
+<audio controls preload="metadata" src="esthetique/medias/power_up_jeux_video_propulsion_acceleration.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Traîneau sur la neige
-[traineaux_glissant_sur_la_neige.wav](https://github.com/user-attachments/files/35623907/traineaux_glissant_sur_la_neige.wav)
+<audio controls preload="metadata" src="esthetique/medias/traineaux_glissant_sur_la_neige.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Traîneau sur le gazon
-[traineaux_glissant_sur_le_gazon.wav](https://github.com/user-attachments/files/35623905/traineaux_glissant_sur_le_gazon.wav)
+<audio controls preload="metadata" src="esthetique/medias/traineaux_glissant_sur_le_gazon.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Collision
-[collision_jeux_video.wav](https://github.com/user-attachments/files/35623904/collision_jeux_video.wav)
+<audio controls preload="metadata" src="esthetique/medias/collision_jeux_video.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Power-up
-[power_up_jeux_video_bulle.wav](https://github.com/user-attachments/files/35623903/power_up_jeux_video_bulle.wav)
+<audio controls preload="metadata" src="esthetique/medias/power_up_jeux_video_bulle.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 ### Conclusion
 
