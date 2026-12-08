@@ -2,6 +2,8 @@
 
 Cette section présente la direction artistique, l'interface utilisateur, les concepts visuels, l'intégration graphique dans Unity ainsi que l'environnement sonore du projet Gyroforce.
 
+## Nathan Simon 
+
 ### 1. Direction artistique
 
 Gyroforce adopte une direction artistique **3D cartoon stylisée, inspirée des jeux de course arcade**. L'objectif est de créer un univers coloré, humoristique et dynamique dans lequel les joueurs peuvent facilement reconnaître les différents éléments du jeu.
@@ -32,31 +34,7 @@ Les environnements et les objets utilisent un style low-poly avec des formes lé
 | Jaune | Accélération et pouvoirs |
 | Violet | Effets spéciaux et pouvoirs |
 
-### 2. Interface utilisateur (UI)
-
-L'interface utilisateur doit être simple, lisible et accessible aux huit joueurs simultanément. Puisque tout le monde partage le même écran, les informations importantes doivent être facilement repérables.
-
-**Éléments de l'interface**
-
-| Élément | Fonction |
-|---|---|
-| Identification des équipes | Distinguer les deux équipes adverses |
-| Barre de progression | Afficher l'avancement de chaque équipe |
-| Compteur de vitesse | Indiquer la vitesse du traîneau |
-| Numéros des joueurs | Identifier les quatre joueurs de chaque équipe |
-| Icônes des pouvoirs | Afficher les pouvoirs obtenus |
-| Compte à rebours | Préparer les joueurs au départ |
-| Indicateur d'accélération | Montrer la puissance d'accélération collective |
-
-**Écrans principaux**
-
-- Écran d'accueil : présentation du logo Gyroforce et accès au jeu.
-- Écran de sélection : choix de l'équipe et de la place dans le traîneau.
-- Écran d'attente : indication des joueurs prêts à commencer.
-- Écran de course : affichage des informations essentielles pendant la partie.
-- Écran de résultats : présentation de l'équipe gagnante et du résultat de la course.
-
-### 3. Concept art
+### 2. Concept art
 
 Le concept art permet de définir l'apparence des différents éléments visuels avant leur modélisation et leur intégration dans Unity.
 
@@ -117,7 +95,7 @@ Chaque pouvoir possède une identité visuelle distincte afin que les joueurs pu
 
 Les pouvoirs utilisent des couleurs vives, des formes simples et des effets lumineux afin d'être facilement reconnaissables pendant la course.
 
-### 4. Démonstration d'intégration
+### 3. Démonstration d'intégration
 
 Cette étape consiste à démontrer comment les différents éléments esthétiques sont intégrés dans le moteur de jeu Unity.
 
@@ -141,7 +119,7 @@ Lorsqu'un joueur récupère un pouvoir :
 
 La démonstration pourra présenter une portion de la forêt montagneuse, le traîneau, quelques obstacles, l'interface de course et un pouvoir fonctionnel.
 
-### 5. Soundboard — Ambiances et effets sonores
+### 4. Soundboard — Ambiances et effets sonores
 
 L'environnement sonore contribue à renforcer l'impression de vitesse, de compétition et de chaos. Le Soundboard est divisé en deux catégories : les ambiances sonores et les effets sonores ponctuels.
 
@@ -207,3 +185,30 @@ La direction artistique de Gyroforce vise à créer une expérience visuelle et 
 ### Crédit et outils utilisés
 
 ChatGPT a été utilisé comme outil d'assistance pour la correction orthographique, grammaticale et syntaxique des textes de cette documentation.
+
+## Cristian Mendoza 
+
+### 1. Interface utilisateur (UI)
+
+L'interface utilisateur doit être simple, lisible et accessible aux huit joueurs simultanément. Puisque tout le monde partage le même écran, les informations importantes doivent être facilement repérables.
+
+**Éléments de l'interface**
+
+| Élément | Fonction |
+|---|---|
+| Identification des équipes | Distinguer les deux équipes adverses |
+| Barre de progression | Afficher l'avancement de chaque équipe |
+| Compteur de vitesse | Indiquer la vitesse du traîneau |
+| Numéros des joueurs | Identifier les quatre joueurs de chaque équipe |
+| Icônes des pouvoirs | Afficher les pouvoirs obtenus |
+| Compte à rebours | Préparer les joueurs au départ |
+| Indicateur d'accélération | Montrer la puissance d'accélération collective |
+
+**Écrans principaux**
+
+- Écran d'accueil : présentation du logo Gyroforce et accès au jeu.
+- Écran de sélection : choix de l'équipe et de la place dans le traîneau.
+- Écran d'attente : indication des joueurs prêts à commencer.
+- Écran de course : affichage des informations essentielles pendant la partie.
+- Écran de résultats : présentation de l'équipe gagnante et du résultat de la course.
+
