@@ -4,7 +4,7 @@
 
 | Équipement                                      | Description                                                                             |
 | :---------------------------------------------- | :-------------------------------------------------------------------------------------- |
-| Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 2080 SUPER(minimum)                              |
+| Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 2080 SUPER(minimum)                         |
 | Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 90u                                           |
 | Appareils mobiles des joueurs (1 à 6)           | Téléphones intelligents ou tablettes                                                    |
 | Point d’accès / routeur sans fil (1)            | Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle. |
@@ -37,7 +37,8 @@
 
 ## Plans d'implantation 2D
 
-![](medias\plan_2D.png)
+![draw.io](medias\plans_2D\plan_2D_drawio.png)
+![figma](medias\plans_2D\plan_2D.png)
 
 ## Plans d'implantation 3D
 
@@ -49,10 +50,10 @@
 
 ## Budget
 
-| Nom produit                                                          | Coût produit                                                                                                                                       | Lien du produit                                                                                                    
-| --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Point d’accès / routeur sans fil (1)	                                                         | 99,98$                                                                                                                                     | [lien amazon](https://www.amazon.ca/TP-Link-AX3000-Router-Archer-AX55/dp/B09G5W9R6R/ref=sr_1_6?crid=38B3LTTR98V53&dib=eyJ2IjoiMSJ9.Vhhm4Gn7J-MrVKvDeKEKLbHr-fMxOqfQ20mOAzMgE7nbGNJb8DM7ayXGNpDuTi4F2vkzDsuHxXM8wrNLRpwnowKwkEGzlsoz6oOjFIrJH2QBal0DDUxGuljo4mCT8YB7sT7pkSfUlp_QbggprRh1SWmDI4fdb84hdApFWcfVPHBjhCykBmedykYJ1MYh-a9ysARIr952acUKtm3WrEn86wK9ZtYfE2V8YUoYtVvzc-vqTTD0XrCdK6uaSOXg3RiBSqApQ-9Bs3nNf7ZA4UTdzq1a0Ls7E0a7bth0TBzXVt8.iFmLPKyAiQk-UVGfDhjJHLiLeECjuiFStuMxb0-Znlo&dib_tag=se&keywords=router%2Bsans%2Bfil&qid=1796760103&sprefix=router%2Bsans%2Bfil%2B%2Caps%2C103&sr=8-6&th=1)                                                                                                   
-|  Abonnement 2 mois NGrok (Pay-as-you-go) | 20$ (USD) / mois | [lien ngrok](https://ngrok.com/pricing) |
-| Budget total |140 + tax | - |
+| Nom produit                             | Coût produit     | Lien du produit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Point d’accès / routeur sans fil (1)    | 99,98$           | [lien amazon](https://www.amazon.ca/TP-Link-AX3000-Router-Archer-AX55/dp/B09G5W9R6R/ref=sr_1_6?crid=38B3LTTR98V53&dib=eyJ2IjoiMSJ9.Vhhm4Gn7J-MrVKvDeKEKLbHr-fMxOqfQ20mOAzMgE7nbGNJb8DM7ayXGNpDuTi4F2vkzDsuHxXM8wrNLRpwnowKwkEGzlsoz6oOjFIrJH2QBal0DDUxGuljo4mCT8YB7sT7pkSfUlp_QbggprRh1SWmDI4fdb84hdApFWcfVPHBjhCykBmedykYJ1MYh-a9ysARIr952acUKtm3WrEn86wK9ZtYfE2V8YUoYtVvzc-vqTTD0XrCdK6uaSOXg3RiBSqApQ-9Bs3nNf7ZA4UTdzq1a0Ls7E0a7bth0TBzXVt8.iFmLPKyAiQk-UVGfDhjJHLiLeECjuiFStuMxb0-Znlo&dib_tag=se&keywords=router%2Bsans%2Bfil&qid=1796760103&sprefix=router%2Bsans%2Bfil%2B%2Caps%2C103&sr=8-6&th=1) |
+| Abonnement 2 mois NGrok (Pay-as-you-go) | 20$ (USD) / mois | [lien ngrok](https://ngrok.com/pricing)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Budget total                            | 140 + tax        | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
-##### *Le reste de l'équipement peut se faire emprunter dans le magasin de TIM*
+##### _Le reste de l'équipement peut se faire emprunter dans le magasin de TIM_
