@@ -5,7 +5,7 @@
 | Équipement                                      | Description                                                                             |
 | :---------------------------------------------- | :-------------------------------------------------------------------------------------- |
 | Station de contrôle mobile (1)                  | Ordinateur sur chariot — NVIDIA GeForce GTX 2080 SUPER(minimum)                         |
-| Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 90u                                           |
+| Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 990U                                         |
 | Appareils mobiles des joueurs (1 à 6)           | Téléphones intelligents ou tablettes                                                    |
 | Point d’accès / routeur sans fil (1)            | Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle. |
 | Enceintes actives (2 à 4)                       | Haut-parleurs amplifiés — Genelec 8020D                                                 |
