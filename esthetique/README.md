@@ -8,20 +8,9 @@ Cette section présente la direction artistique, l'interface utilisateur, les co
 
 ### 1. Direction artistique
 
-Gyroforce adopte une direction artistique **3D cartoon stylisée, inspirée des jeux de course arcade**. L'objectif est de créer un univers coloré, humoristique et dynamique dans lequel les joueurs peuvent facilement reconnaître les différents éléments du jeu.
+Gyroforce adopte une direction artistique **3D cartoon stylisée, inspirée des jeux de course arcade**.
 
-Les environnements et les objets utilisent un style low-poly avec des formes légèrement exagérées, des textures stylisées et des couleurs contrastées. L'ensemble doit conserver une apparence cohérente entre les différentes cartes et les éléments du jeu.
-
-**Les principales caractéristiques visuelles sont :**
-
-- Des couleurs vives et contrastées.
-- Des formes arrondies et légèrement exagérées.
-- Des modèles 3D stylisés de type low-poly.
-- Des textures peintes et des matériaux simples.
-- Des environnements naturels riches en détails.
-- Des obstacles originaux et humoristiques.
-- Des animations dynamiques.
-- Des effets visuels lors de l'utilisation des pouvoirs.
+Les environnements et les objets utilisent un style low-poly, des textures stylisées et des couleurs contrastées. L'ensemble doit conserver une apparence cohérente entre les différentes cartes et les éléments du jeu.
 
 **Palette de couleurs**
 
@@ -42,7 +31,7 @@ Le concept art permet de définir l'apparence des différents éléments visuels
 
 ## **Carte 1 — Forêt montagneuse**
 
-Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant vers l'avant-plan. Le chemin présente des traces de pneus, des flaques de boue et différents éléments à découvrir pendant la course.
+Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant. Le chemin présente des traces de pneus, des flaques de boue et différents éléments à découvrir pendant la course.
 
 **Éléments visuels :**
 
@@ -51,7 +40,6 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 - Parcours descendant en terre avec des traces de pneus et des flaques de boue.
 - Rochers, fleurs et petites plantes qui bordent le parcours.
 - Bulles de pouvoir lumineuses avec des points d'interrogation.
-- Végétation dense et éléments naturels stylisés.
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
 
@@ -59,7 +47,7 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 ## **Carte 2 — Montagne enneigée**
 
-Ambiance : un environnement hivernal coloré composé de grandes montagnes enneigées, de sapins et de formations glacées. Le parcours descend à travers les montagnes et propose différentes zones de glissade ainsi que des obstacles surprenants.
+Ambiance : un environnement hivernal coloré composé de grandes montagnes enneigées, de sapins et de blocs de glace. Le parcours descend à travers les montagnes et propose différentes zones de glissade ainsi que des obstacles.
 
 **Éléments visuels :**
 
@@ -77,11 +65,10 @@ Ambiance : un environnement hivernal coloré composé de grandes montagnes ennei
 
 ## **Le traîneau**
 
-Le traîneau possède un design cartoon simple et reconnaissable. Il est conçu pour accueillir quatre joueurs et possède une structure principalement composée de bois et de pièces métalliques. Des patins permettent son déplacement sur les différentes surfaces.
+Le traîneau possède un design low poly simple. Il est conçu pour accueillir quatre joueurs et possède une structure principalement composée de bois et de pièces métalliques. Des patins permettent son déplacement sur les différentes surfaces.
 
-Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et de petits indicateurs lumineux, ajoutent une touche originale au design sans surcharger son apparence.
+Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et de petits indicateurs lumineux.
 
-Son style doit rester cohérent avec l'univers humoristique et coloré de Gyroforce ainsi qu'avec les deux environnements.
 
 <img width="1672" alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
 
@@ -119,8 +106,6 @@ Lorsqu'un joueur récupère un pouvoir :
 - Un effet visuel accompagne l'activation du pouvoir.
 - Un son spécifique est joué.
 
-La démonstration pourra présenter une portion de la forêt montagneuse, le traîneau, quelques obstacles, l'interface de course et un pouvoir fonctionnel.
-
 ### 4. Soundboard — Ambiances et effets sonores
 
 L'environnement sonore contribue à renforcer l'impression de vitesse, de compétition et de chaos. Le Soundboard est divisé en deux catégories : les ambiances sonores et les effets sonores ponctuels.
@@ -155,10 +140,6 @@ L'environnement sonore contribue à renforcer l'impression de vitesse, de compé
 Les sons seront intégrés à l'aide des composants Audio Source et Audio Mixer.
 
 L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores :
-
-- Musique : musiques des deux environnements.
-- Ambiance : sons environnementaux continus.
-- Effets sonores : collisions, pouvoirs et accélérations.
 
 **Extraits sonores**
 
