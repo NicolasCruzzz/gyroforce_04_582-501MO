@@ -4,10 +4,10 @@ Ce site présente la faisabilité d'un _concept d'expérience multimédia_ prés
 
 ## Équipe
 
-- Nicolas Cruz : technique
-- Christian Mendoza : esthétique
-- Nathan Salope : esthétique
-- Xavier Martineau : programmation
+- Nicolas Cruz : Technique
+- Christian Mendoza : Esthétique d'interface utilisateur (IU)
+- Nathan Simon : Esthétique des environnements
+- Xavier Martineau : Programmation
 
 ## Résumé du projet
 

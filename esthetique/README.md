@@ -1,6 +1,6 @@
 # Esthétique
 
-## 🎨 Esthétique — Gyroforce
+## Esthétique — Gyroforce
 
 Cette section présente la direction artistique, l'interface utilisateur, les concepts visuels, l'intégration graphique dans Unity ainsi que l'environnement sonore du projet Gyroforce.
 
