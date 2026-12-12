@@ -8,7 +8,7 @@ Cette section présente la direction artistique, l'interface utilisateur, les co
 
 ### 1. Direction artistique
 
-Gyroforce adopte une direction artistique **3D cartoon stylisée, inspirée des jeux de course arcade**.
+Gyroforce adopte une direction artistique **3D low poly**.
 
 Les environnements et les objets utilisent un style low-poly, des textures stylisées et des couleurs contrastées. L'ensemble doit conserver une apparence cohérente entre les différentes cartes et les éléments du jeu.
 
