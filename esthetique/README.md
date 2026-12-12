@@ -47,6 +47,7 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 <img alt="foret" src="https://github.com/user-attachments/assets/a65aef06-9c9e-4296-855a-0f6183626f2c" />
 
 <img alt="foret_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
+<img alt="foret_3" src="https://github.com/user-attachments/assets/cc1f9b57-1d70-4e2c-9852-476916baffdd" />
 
 ### **Parcours**
 <img height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
