@@ -65,7 +65,7 @@ Ambiance : un environnement hivernal coloré composé de grandes montagnes ennei
 
 **Couleurs dominantes :** blanc, bleu pâle et turquoise.
 
-<img width="1672" alt="Concept art de la montagne enneigée" src="https://github.com/user-attachments/assets/8139e0ef-e0c1-4e5b-baeb-d1620db7d4e2" />
+
 
 ## **Le traîneau**
 
