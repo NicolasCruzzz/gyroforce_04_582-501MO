@@ -31,7 +31,7 @@ Le concept art permet de définir l'apparence des différents éléments visuels
 
 ## **Carte 1 — Forêt montagneuse**
 
-Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant. Le chemin présente des traces de pneus, des flaques de boue et différents éléments à découvrir pendant la course.
+Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant. Le chemin présente des traces de pneus, des flaques de boue, etc.
 
 **Éléments visuels :**
 
