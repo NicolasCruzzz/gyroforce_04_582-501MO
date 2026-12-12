@@ -1,27 +1,26 @@
 # Technique
 
-## Technique
-
 ### Équipements
 
-- **Station de contrôle mobile (1) :** Poste informatique installé sur un chariot faisant tourner Unity afin de piloter la partie, les connexions des joueurs et l’affichage.
-- **Vidéoprojecteur (1) :** Appareil de projection grand format diffusant l’aire de jeu commune sur un mur ou un écran.
-- **Appareils mobiles des joueurs (1 à 6) :** Téléphones intelligents ou tablettes servant de manettes sans fil via le réseau local.
-- **Point d’accès / routeur sans fil (1) :** Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle.
-- **Enceintes actives (2) :** Haut-parleurs amplifiés assurant la diffusion sonore en stéréo pour l’immersion collective.
-- **Émetteur et récepteur vidéo (1 paire) :** Module émetteur/récepteur assurant la liaison vidéo entre l’ordinateur et le vidéoprojecteur.
-- **Câblage réseau RJ45 / Ethernet (3 à 4) :** Câbles filaires reliant les équipements au réseau local ou à l’accès internet.
-- **Liaison vidéo filaire (1) :** Câble HDMI ou DisplayPort connectant le poste de contrôle à la chaîne vidéo/projection.
-- **Liaison audio symétrique (2) :** Câbles XLR acheminant le signal sonore vers les enceintes amplifiées.
-- **Câbles secteur :** Cordons d’alimentation adaptés au vidéoprojecteur, aux enceintes et aux périphériques.
-- **Distribution électrique (multiprise / rallonge) :** Bloc multiprise et rallonge sécurisant l’alimentation de l’ensemble de l’installation.
-- **Projecteur de plafond American DJ :** Luminaire de plafond contribuant à l’ambiance lumineuse de la salle.
-- **Barres / tubes lumineux LED (2 à 4) :** Luminaires d’ambiance modulés en boucle selon des données.
-- **Contrôleur / interface lumineuse (1) :** Boîtier permettant le chaînage (_daisy chain_) des luminaires et leur liaison au poste informatique.
-- **Câbles d’extension lumineux (2 à 4) :** Rallonges permettant d’espacer les luminaires selon la configuration de l’espace.
-- **Bloc d’alimentation du contrôleur lumineux (1) :** Transformateur fournissant l’énergie électrique au boîtier de gestion des lumières.
-- **Rotules / sphères d’alignement lumineux (2) :** Pièces de maintien assurant l’alignement rectiligne des tubes lumineux.
-- **Processeur / carte graphique externe (1) :** Unité graphique additionnelle dédiée à la conversion des données visuelles en signaux couleur pour l’éclairage.
+| Équipement                                      | Description                                                                             |
+| :---------------------------------------------- | :-------------------------------------------------------------------------------------- |
+| Station de contrôle mobile (1)                  | Ordinateur sur chariot — chariot + ordi avec NVIDIA GeForce GTX 2080 SUPER(minimum), Intel Core i5-7400(minimum) et 16gb de ram minimum)                       |
+| Vidéoprojecteur (1)                             | Projecteur grand format — Epson PowerLite 990U                                          |
+| Appareils mobiles des joueurs (1 à 6)           | Téléphones intelligents ou tablettes                                                    |
+| Point d’accès / routeur sans fil (1)            | Routeur local permettant aux appareils mobiles d’accéder à l’interface web de contrôle. |
+| Enceintes actives (2 à 4)                       | Haut-parleurs amplifiés — Genelec 8020D                                                 |
+| Émetteur et récepteur vidéo (1 paire)           | Émetteur et récepteur vidéo                                                             |
+| Câblage réseau RJ45 / Ethernet (3 à 4)          | Câbles Ethernet 10 mètres                                                               |
+| Liaison vidéo filaire (1)                       | Câble HDMI ou DisplayPort pour afficher la projection                                   |
+| Liaison audio symétrique (2)                    | Câbles XLR pour le signal sonore vers les enceintes amplifiées.                         |
+| Câbles secteur (4 à 5)                          | Câbles d’alimentation                                                                   |
+| Distribution électrique (multiprise / rallonge) | Multiprise / rallonge électrique                                                        |
+| Lumière DEL plate et colorée (2)                | DEL American DJ 5P HEX                                                                  |
+| Barres / tubes lumineux LED (2 à 4)             | Tubes LED — 9,5 pouces (personnalisés)                                                  |
+| Contrôleur / interface lumineuse (1)            | Boîtier de contrôle lumineux — BC204                                                    |
+| Câbles d’extension lumineux (2 à 4)             | Rallonges permettant d’espacer les luminaires selon la configuration de l’espace.       |
+| Bloc d’alimentation du contrôleur lumineux (1)  | Alimentation pour contrôleur lumineux                                                   |
+| Barrières rétractables (2)                      | Empêcher des passants à travers la projection                                           |
 
 ### Logiciels
 
@@ -30,12 +29,31 @@
 - **Diffusion vidéo :** Affichage plein écran via Unity dirigé vers le vidéoprojecteur (et la chaîne d’éclairage au besoin).
 - **Conception sonore :** Reaper (création, mixage et exportation des musiques d’ambiance, effets sonores et retours audio).
 - **Pilotage de l’éclairage :** Hyper HDR (gestion et synchronisation des effets lumineux d’ambiance à partir des signaux visuels/données).
-- **Capteurs :** Aucun capteur physique externe à installer dans la salle ; l’orientation et l’inclinaison reposent sur les capteurs intégrés des téléphones intelligents des joueurs.
+- **Capteurs :** Aucun capteur physique externe à installer dans la salle. C'est l’orientation et l’inclinaison qui repose sur les capteurs intégrés des téléphones intelligents des joueurs.
 
 ## Synoptique
 
-## Plans d'implantation 2D et 3D
+![](medias\synoptique_v2.png)
 
-![Maquette 2D](plan_2D.png)
+## Plans d'implantation 2D
+
+![draw.io](medias\plans_2D\plan_2D_drawio.png)
+![figma](medias\plans_2D\plan_2D.png)
+
+## Plans d'implantation 3D
+
+![angle 1](medias\plans_3D\plan_3D_1.png)
+![angle 2](medias\plans_3D\plan_3D_2.png)
+![angle 3](medias\plans_3D\plan_3D_3.png)
+![angle 4](medias\plans_3D\plan_3D_4.png)
+![angle 5](medias\plans_3D\plan_3D_5.png)
 
 ## Budget
+
+| Nom produit                             | Coût produit     | Lien du produit                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Point d’accès / routeur sans fil (1)    | 99,98$           | [lien amazon](https://www.amazon.ca/TP-Link-AX3000-Router-Archer-AX55/dp/B09G5W9R6R/ref=sr_1_6?crid=38B3LTTR98V53&dib=eyJ2IjoiMSJ9.Vhhm4Gn7J-MrVKvDeKEKLbHr-fMxOqfQ20mOAzMgE7nbGNJb8DM7ayXGNpDuTi4F2vkzDsuHxXM8wrNLRpwnowKwkEGzlsoz6oOjFIrJH2QBal0DDUxGuljo4mCT8YB7sT7pkSfUlp_QbggprRh1SWmDI4fdb84hdApFWcfVPHBjhCykBmedykYJ1MYh-a9ysARIr952acUKtm3WrEn86wK9ZtYfE2V8YUoYtVvzc-vqTTD0XrCdK6uaSOXg3RiBSqApQ-9Bs3nNf7ZA4UTdzq1a0Ls7E0a7bth0TBzXVt8.iFmLPKyAiQk-UVGfDhjJHLiLeECjuiFStuMxb0-Znlo&dib_tag=se&keywords=router%2Bsans%2Bfil&qid=1796760103&sprefix=router%2Bsans%2Bfil%2B%2Caps%2C103&sr=8-6&th=1) |
+| Abonnement 2 mois NGrok (Pay-as-you-go) | 20$ (USD) / mois | [lien ngrok](https://ngrok.com/pricing)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Budget total                            | 140 + tax        | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+
+##### _Le reste de l'équipement peut se faire emprunter dans le magasin de TIM_
