@@ -180,13 +180,6 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 #### Power-up
 <audio controls preload="metadata" src="esthetique/medias/power_up_jeux_video_bulle.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
-### Conclusion
-
-La direction artistique de Gyroforce vise à créer une expérience visuelle et sonore cohérente avec le caractère compétitif et humoristique du projet. L'utilisation d'environnements 3D stylisés, d'un traîneau reconnaissable, d'obstacles originaux, d'une interface facilement compréhensible et d'effets visuels dynamiques permettra de renforcer l'immersion des joueurs et de rendre l'expérience plus divertissante.
-
-### Crédit et outils utilisés
-
-ChatGPT a été utilisé comme outil d'assistance pour la correction orthographique, grammaticale et syntaxique des textes de cette documentation.
 
 ## Cristian Mendoza 
 
