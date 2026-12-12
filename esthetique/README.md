@@ -43,7 +43,8 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
 
-<img width="1920" alt="Concept art de la forêt montagneuse" src="https://github.com/user-attachments/assets/425704c5-6fe4-4789-9416-95ed60e6c686" />
+<img width="1920" height="1080" alt="foret" src="https://github.com/user-attachments/assets/c01d5461-6a81-4687-abbe-79ec58c7c1c0" />
+
 
 ### **Parcours**
 <img width="1920" height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
