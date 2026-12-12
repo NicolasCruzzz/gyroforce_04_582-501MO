@@ -50,7 +50,7 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 <img alt="foret_3" src="https://github.com/user-attachments/assets/cc1f9b57-1d70-4e2c-9852-476916baffdd" />
 
 ### **Parcours**
-<img height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
+<img alt="map" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
 
 
 ## **Carte 2 — Montagne enneigée**
