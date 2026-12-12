@@ -44,7 +44,7 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
 
-<img width="1920" height="1080" alt="foret" src="https://github.com/user-attachments/assets/c01d5461-6a81-4687-abbe-79ec58c7c1c0" />
+
 <img width="1920" height="1080" alt="foret_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
 
 ### **Parcours**
