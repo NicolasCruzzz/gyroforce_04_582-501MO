@@ -44,11 +44,12 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
 
+<img alt="foret" src="https://github.com/user-attachments/assets/a65aef06-9c9e-4296-855a-0f6183626f2c" />
 
-<img width="1920" height="1080" alt="foret_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
+<img alt="foret_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
 
 ### **Parcours**
-<img width="1920" height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
+<img height="1080" alt="Untitled-1" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
 
 
 ## **Carte 2 — Montagne enneigée**
@@ -76,7 +77,7 @@ Le traîneau possède un design low poly simple. Il est conçu pour accueillir q
 Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et de petits indicateurs lumineux.
 
 
-<img width="1672" alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
+<img alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
 
 ## **Les pouvoirs**
 
