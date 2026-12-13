@@ -19,8 +19,6 @@ Les environnements et les objets utilisent un style low-poly, des textures styli
 |---|---|
 | Vert | Environnement de forêt montagneuse |
 | Brun | Chemins de terre et éléments naturels |
-| Blanc et bleu pâle | Environnement enneigé |
-| Turquoise | Glace et éléments lumineux |
 | Bleu | Équipe bleue et éléments d'interface |
 | Rouge | Équipe rouge et éléments d'alerte |
 | Jaune | Accélération et pouvoirs |
@@ -51,24 +49,6 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 ### **Parcours**
 <img alt="map" src="https://github.com/user-attachments/assets/dea5c34e-bee6-4793-b78d-0aba8bce482e" />
-
-
-## **Carte 2 — Montagne enneigée**
-
-Ambiance : un environnement hivernal coloré composé de grandes montagnes enneigées, de sapins et de blocs de glace. Le parcours descend à travers les montagnes et propose différentes zones de glissade ainsi que des obstacles.
-
-**Éléments visuels :**
-
-- Grandes montagnes rocheuses recouvertes de neige.
-- Sapins enneigés.
-- Pentes glacées et zones de glissade.
-- Igloos et petits chalets.
-- Bonhommes de neige.
-- Blocs de glace et obstacles.
-- Effets de vent et de tempête de neige.
-
-**Couleurs dominantes :** blanc, bleu pâle et turquoise.
-
 
 
 ## **Le traîneau**
@@ -156,9 +136,6 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 
 #### Accélération
 <audio controls preload="metadata" src="esthetique/medias/power_up_jeux_video_propulsion_acceleration.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
-
-#### Traîneau sur la neige
-<audio controls preload="metadata" src="esthetique/medias/traineaux_glissant_sur_la_neige.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
 #### Traîneau sur le gazon
 <audio controls preload="metadata" src="esthetique/medias/traineaux_glissant_sur_le_gazon.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
