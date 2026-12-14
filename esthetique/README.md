@@ -204,24 +204,27 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 
 ![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_5.png)
 
-![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_6.png)
+![Écran d'annonce de la carte (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_6.png)
 
 ### **Écran d'attente**
 - Écran d'attente : Indication des joueurs prêts à commencer.
 
-![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_7.png)
+![Écran d'attente (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_7.png)
+
 ![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_8.png)
 
 ### **Écran de course**
 - Écran de course : Affichage des informations essentielles pendant la partie.
 
-![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_9.png)
+![Écran de course (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_9.png)
+
 ![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_10.png)
 
 ### **Écran de résultats**
 - Écran de résultats : Présentation de l'équipe gagnante et du résultat de la course.
 
-![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_11.png)
+![Écran de résultats (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_11.png)
+
 ![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_12.png)
 
 ### **Extraits sonores (IU)**

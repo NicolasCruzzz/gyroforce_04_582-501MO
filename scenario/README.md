@@ -21,7 +21,13 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #1 : Introduction et assignation des chaises
 
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%231)
+![Écran d'accueil (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_1.png)
+
+![Écran d'accueil (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_2.png)
+
+![Écran de sélection (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_3.png)
+
+![Écran de sélection (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_4.png)
 
 **Ce que l’interacteur voit :**
 
@@ -51,13 +57,23 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ---
 
-## Scène #2 : Course
+## Scène #2 : Annonce de carte, attente et course
 
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%232)
+![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_5.png)
+
+![Écran d'annonce de la carte (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_6.png)
+
+![Écran d'attente (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_7.png)
+
+![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_8.png)
+
+![Écran de course (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_9.png)
+
+![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_10.png)
 
 **Ce que l’interacteur voit :**
 
-- Sur l’écran projeté : la carte choisie (**Jungle** ou **Arctique**), les traîneaux de **Team A** et **Team B**, les indicateurs des joueurs `1` à `4`, les effets de vitesse et de collision, l’annonce du numéro de chaise (`1` à `4`) tiré au sort pour un pouvoir, les modifications permanentes du parcours et la ligne d’arrivée.
+- Sur l’écran projeté : la carte choisie aléatoirement (**Jungle** ou **Arctique**), les traîneaux de **Team A** et **Team B**, les indicateurs des joueurs `1` à `4`, les effets de vitesse et de collision, l’annonce du numéro de chaise (`1` à `4`) tiré au sort pour un pouvoir, les modifications permanentes du parcours et la ligne d’arrivée.
 - Sur son téléphone intelligent : les commandes actives de course (inclinaison du téléphone tenu à l’horizontale pour diriger, maintien du bouton `A` pour accélérer, et déclenchement du pouvoir lorsqu’il est attribué à son numéro de chaise).
 - Dans l’espace : les bâtons lumineux et l’éclairage d’ambiance réagissant au rythme de la course et aux événements.
 
@@ -87,7 +103,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #3 : Fin de la course
 
-![](https://placehold.co/600x400?text=Sc%C3%A9narimage+-+Sc%C3%A8ne+%233)
+![Écran de résultats (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_11.png)
+
+![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_12.png)
 
 **Ce que l’interacteur voit :**
 
