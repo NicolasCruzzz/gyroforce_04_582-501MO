@@ -188,38 +188,41 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 ### **Écran d'accueil**
 - Écran d'accueil : Présentation du logo Gyroforce et accès au jeu.
 
-![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_1.png)
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_2.png)
+![Écran d'accueil (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_1.png)
+
+![Écran d'accueil (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_2.png)
 
 ### **Écran de sélection**
 - Écran de sélection : Choix de l'équipe et de la place dans le traîneau.
 
-![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_3.png)
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_4.png)
+![Écran de sélection (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_3.png)
+
+![Écran de sélection (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_4.png)
 
 ### **Écran d'annonce de la carte**
 - Écran d'annonce de la carte : Révélation du circuit choisi aléatoirement avant le début de la course.
 
-![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_5.png)
-![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_6.png)
+![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_5.png)
+
+![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_6.png)
 
 ### **Écran d'attente**
 - Écran d'attente : Indication des joueurs prêts à commencer.
 
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_7.png)
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_8.png)
+![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_7.png)
+![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_8.png)
 
 ### **Écran de course**
 - Écran de course : Affichage des informations essentielles pendant la partie.
 
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_9.png)
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_10.png)
+![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_9.png)
+![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_10.png)
 
 ### **Écran de résultats**
 - Écran de résultats : Présentation de l'équipe gagnante et du résultat de la course.
 
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_11.png)
-![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_12.png)
+![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_11.png)
+![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_12.png)
 
 ### **Extraits sonores (IU)**
 
