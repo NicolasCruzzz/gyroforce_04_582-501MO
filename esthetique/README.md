@@ -62,6 +62,14 @@ Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et 
 <img alt="traineaux" src="https://github.com/user-attachments/assets/6aeed34f-1bfc-4cc4-b1f4-0c58b4a9d0bd" />
 <img alt="traineaux_3" src="https://github.com/user-attachments/assets/359ac8b9-6136-42df-8566-0fdcce77650d" />
 
+## **Les Personnages**
+
+Les personnages son en low poly simple et avec des couleurs simples de veste.
+
+
+<img alt="perso_3" src="https://github.com/user-attachments/assets/8d274f5d-9931-4db6-b848-81c456f257ce" />
+<img alt="perso_2" src="https://github.com/user-attachments/assets/52d7e60f-4dbc-4ca7-9f6c-128f57bd3bf3" />
+<img alt="perso" src="https://github.com/user-attachments/assets/ac61592f-009f-4c54-a2e2-bc4c13e54fd3" />
 
 ## **Les pouvoirs**
 
