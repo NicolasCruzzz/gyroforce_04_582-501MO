@@ -188,7 +188,7 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 ### **Écran d'accueil**
 - Écran d'accueil : Présentation du logo Gyroforce et accès au jeu.
 
-![Écran d'accueil (Grand écran) par Affinity](medias/Esthetique_Ui_Gyroforce_1.png)
+![Écran d'accueil (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_1.png)
 
 ![Écran d'accueil (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_2.png)
 
