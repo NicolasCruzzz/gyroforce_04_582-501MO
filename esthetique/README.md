@@ -179,6 +179,10 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 **Écrans principaux**
 
 - Écran d'accueil : présentation du logo Gyroforce et accès au jeu.
+
+### **Parcours**
+![figma](medias\foret_2.jpg)
+
 - Écran de sélection : choix de l'équipe et de la place dans le traîneau.
 - Écran d'attente : indication des joueurs prêts à commencer.
 - Écran de course : affichage des informations essentielles pendant la partie.
