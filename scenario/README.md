@@ -59,17 +59,17 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #2 : Annonce de carte, attente et course
 
-![Écran d'annonce de la carte (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_5.png)
+![Écran d'annonce de la carte (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_5.png)
 
-![Écran d'annonce de la carte (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_6.png)
+![Écran d'annonce de la carte (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_6.png)
 
-![Écran d'attente (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_7.png)
+![Écran d'attente (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_7.png)
 
-![Écran d'attente (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_8.png)
+![Écran d'attente (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_8.png)
 
-![Écran de course (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_9.png)
+![Écran de course (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_9.png)
 
-![Écran de course (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_10.png)
+![Écran de course (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_10.png)
 
 **Ce que l’interacteur voit :**
 
@@ -103,9 +103,9 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #3 : Fin de la course
 
-![Écran de résultats (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_11.png)
+![Écran de résultats (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_11.png)
 
-![Écran de résultats (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_12.png)
+![Écran de résultats (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_12.png)
 
 **Ce que l’interacteur voit :**
 
