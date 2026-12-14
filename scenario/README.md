@@ -21,13 +21,13 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #1 : Introduction et assignation des chaises
 
-![Écran d'accueil (Grand écran) par Affinity](./medias/Esthetique_UI_Gyroforce_1.png)
+![Écran d'accueil (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_1.png)
 
-![Écran d'accueil (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_2.png)
+![Écran d'accueil (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_2.png)
 
-![Écran de sélection (Grand écran) par Affinity](medias\Esthetique_UI_Gyroforce_3.png)
+![Écran de sélection (Grand écran) par Affinity](./medias/Esthetique_Ui_Gyroforce_3.png)
 
-![Écran de sélection (Écran mobile) par Affinity](medias\Esthetique_UI_Gyroforce_4.png)
+![Écran de sélection (Écran mobile) par Affinity](./medias/Esthetique_Ui_Gyroforce_4.png)
 
 **Ce que l’interacteur voit :**
 
