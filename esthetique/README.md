@@ -16,7 +16,7 @@ Les environnements et les objets utilisent un style low-poly, des textures styli
 
 | Couleur | Utilisation                           |
 | ------- | ------------------------------------- |
-| Vert    | Environnement de forêt montagneuse    |
+| Vert    | Environnement de la jungle            |
 | Brun    | Chemins de terre et éléments naturels |
 | Bleu    | Équipe bleue et éléments d'interface  |
 | Rouge   | Équipe rouge et éléments d'alerte     |
@@ -27,13 +27,13 @@ Les environnements et les objets utilisent un style low-poly, des textures styli
 
 Le concept art permet de définir l'apparence des différents éléments visuels avant leur modélisation et leur intégration dans Unity.
 
-## **Carte 1 — Forêt montagneuse**
+## **Carte 1 — Jungle**
 
-Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant. Le chemin présente des traces de pneus, des flaques de boue, etc.
+Ambiance : Une jungle colorée entourée de grands sapins, de montagnes rocheuses et de collines verdoyantes. Un parcours de terre traverse l'environnement en descendant. Le chemin présente des traces de pneus, des flaques de boue, etc.
 
 **Éléments visuels :**
 
-- Grands sapins et arbres morts dispersés dans la forêt.
+- Grands sapins et arbres morts dispersés dans la jungle.
 - Montagnes rocheuses et collines verdoyantes en arrière-plan.
 - Parcours descendant en terre avec des traces de pneus et des flaques de boue.
 - Rochers, fleurs et petites plantes qui bordent le parcours.
@@ -41,10 +41,10 @@ Ambiance : une forêt montagneuse colorée entourée de grands sapins, de montag
 
 **Couleurs dominantes :** vert, brun, gris et bleu pâle.
 
-<img alt="foret" src="https://github.com/user-attachments/assets/a65aef06-9c9e-4296-855a-0f6183626f2c" />
+<img alt="jungle" src="https://github.com/user-attachments/assets/a65aef06-9c9e-4296-855a-0f6183626f2c" />
 
-<img alt="foret_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
-<img alt="foret_3" src="https://github.com/user-attachments/assets/cc1f9b57-1d70-4e2c-9852-476916baffdd" />
+<img alt="jungle_2" src="https://github.com/user-attachments/assets/ed888ced-090f-4dcf-ad5f-c2cbc05500fe" />
+<img alt="jungle_3" src="https://github.com/user-attachments/assets/cc1f9b57-1d70-4e2c-9852-476916baffdd" />
 
 ### **Parcours**
 
