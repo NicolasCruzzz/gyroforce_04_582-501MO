@@ -58,7 +58,10 @@ Le traîneau possède un design low poly simple. Il est conçu pour accueillir q
 Quelques éléments technologiques, comme des bonbonnes de gaz à l'arrière et de petits indicateurs lumineux.
 
 
-<img alt="Concept art du traîneau quatre places" src="https://github.com/user-attachments/assets/31c615af-c76d-475d-819a-688734963f40" />
+<img alt="traineaux_2" src="https://github.com/user-attachments/assets/9e586b18-927b-4227-b14d-1d4b257b7bd2" />
+<img alt="traineaux" src="https://github.com/user-attachments/assets/6aeed34f-1bfc-4cc4-b1f4-0c58b4a9d0bd" />
+<img alt="traineaux_3" src="https://github.com/user-attachments/assets/359ac8b9-6136-42df-8566-0fdcce77650d" />
+
 
 ## **Les pouvoirs**
 
