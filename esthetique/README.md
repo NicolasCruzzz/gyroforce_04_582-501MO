@@ -250,3 +250,5 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 ##### Annulation de choix — Action
 
 <audio controls preload="metadata" src="esthetique/medias/audio/scénario 3/actions/SON_ANNULATION_CHOIX.mp3">Votre navigateur ne prend pas en charge la lecture audio.</audio>
+
+_Le GML a été utilisé dans le but de séparer et organiser les sons uniquement_
