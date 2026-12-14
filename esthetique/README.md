@@ -165,9 +165,9 @@ L'Audio Mixer permettra de séparer et de contrôler différents groupes sonores
 
 <audio controls preload="metadata" src="esthetique\medias\audio\scénario 2\automatisations\COLLISION_NATHAN.wav">Votre navigateur ne prend pas en charge la lecture audio.</audio>
 
-## Cristian Mendoza
+## Christian Mendoza
 
-### 1. Interface utilisateur (UI)
+### 1. Interface utilisateur (IU)
 
 L'interface utilisateur doit être simple, lisible et accessible aux huit joueurs simultanément. Puisque tout le monde partage le même écran, les informations importantes doivent être facilement repérables.
 
@@ -185,17 +185,43 @@ L'interface utilisateur doit être simple, lisible et accessible aux huit joueur
 
 **Écrans principaux**
 
-- Écran d'accueil : présentation du logo Gyroforce et accès au jeu.
+### **Écran d'accueil**
+- Écran d'accueil : Présentation du logo Gyroforce et accès au jeu.
 
-### **Parcours**
-![figma](medias\foret_2.jpg)
+![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_1.png)
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_2.png)
 
-- Écran de sélection : choix de l'équipe et de la place dans le traîneau.
-- Écran d'attente : indication des joueurs prêts à commencer.
-- Écran de course : affichage des informations essentielles pendant la partie.
-- Écran de résultats : présentation de l'équipe gagnante et du résultat de la course.
+### **Écran de sélection**
+- Écran de sélection : Choix de l'équipe et de la place dans le traîneau.
 
-**Extraits sonores**
+![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_3.png)
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_4.png)
+
+### **Écran d'annonce de la carte**
+- Écran d'annonce de la carte : Révélation du circuit choisi aléatoirement avant le début de la course.
+
+![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_5.png)
+![Écran d'accueil (Grand écran)](medias\Esthetique_UI_Gyroforce_6.png)
+
+### **Écran d'attente**
+- Écran d'attente : Indication des joueurs prêts à commencer.
+
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_7.png)
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_8.png)
+
+### **Écran de course**
+- Écran de course : Affichage des informations essentielles pendant la partie.
+
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_9.png)
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_10.png)
+
+### **Écran de résultats**
+- Écran de résultats : Présentation de l'équipe gagnante et du résultat de la course.
+
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_11.png)
+![Écran d'accueil (Écran mobile)](medias\Esthetique_UI_Gyroforce_12.png)
+
+### **Extraits sonores (IU)**
 
 #### Scénario 1 — Menu
 
